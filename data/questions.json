@@ -1,0 +1,576 @@
+{
+  "title": "Local practice bank",
+  "description": "These are original practice questions written for this tracker. They are not official JAMB past questions. Add verified past-question material only from sources you are entitled to use.",
+  "questions": [
+    {
+      "id": "q001",
+      "subjectId": "mathematics",
+      "topicId": "math-number-bases",
+      "question": "Convert 1011₂ to base ten.",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "answerIndex": 2,
+      "explanation": "1011₂ = 1×8 + 0×4 + 1×2 + 1×1 = 11.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q002",
+      "subjectId": "mathematics",
+      "topicId": "math-fractions-percentages",
+      "question": "A trader buys an item for ₦8,000 and sells it for ₦9,200. What is the percentage profit?",
+      "options": [
+        "10%",
+        "12%",
+        "15%",
+        "20%"
+      ],
+      "answerIndex": 2,
+      "explanation": "Profit = ₦1,200. Percentage profit = 1,200/8,000 × 100 = 15%.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q003",
+      "subjectId": "mathematics",
+      "topicId": "math-indices-log-surds",
+      "question": "Simplify 2³ × 2⁴.",
+      "options": [
+        "2⁷",
+        "2¹²",
+        "2¹",
+        "2⁴"
+      ],
+      "answerIndex": 0,
+      "explanation": "When multiplying powers with the same base, add the indices: 3 + 4 = 7.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q004",
+      "subjectId": "mathematics",
+      "topicId": "math-sets",
+      "question": "If n(A)=18, n(B)=15 and n(A∩B)=6, find n(A∪B).",
+      "options": [
+        "21",
+        "27",
+        "33",
+        "39"
+      ],
+      "answerIndex": 1,
+      "explanation": "n(A∪B)=n(A)+n(B)−n(A∩B)=18+15−6=27.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q005",
+      "subjectId": "mathematics",
+      "topicId": "math-polynomials",
+      "question": "Factorise x² − 5x + 6.",
+      "options": [
+        "(x−1)(x−6)",
+        "(x+2)(x+3)",
+        "(x−2)(x−3)",
+        "(x+1)(x−6)"
+      ],
+      "answerIndex": 2,
+      "explanation": "The two numbers with product 6 and sum −5 are −2 and −3.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q006",
+      "subjectId": "mathematics",
+      "topicId": "math-variation",
+      "question": "If y varies directly as x and y=18 when x=6, find y when x=10.",
+      "options": [
+        "24",
+        "28",
+        "30",
+        "36"
+      ],
+      "answerIndex": 2,
+      "explanation": "y=kx; k=18/6=3. When x=10, y=30.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q007",
+      "subjectId": "mathematics",
+      "topicId": "math-progression",
+      "question": "Find the 10th term of the arithmetic progression 3, 7, 11, ...",
+      "options": [
+        "35",
+        "39",
+        "40",
+        "43"
+      ],
+      "answerIndex": 1,
+      "explanation": "a=3, d=4. T₁₀ = a+9d = 3+36 = 39.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q008",
+      "subjectId": "mathematics",
+      "topicId": "math-trigonometry",
+      "question": "What is sin 30°?",
+      "options": [
+        "0",
+        "1/2",
+        "√2/2",
+        "1"
+      ],
+      "answerIndex": 1,
+      "explanation": "The exact sine of 30° is 1/2.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q009",
+      "subjectId": "mathematics",
+      "topicId": "math-differentiation",
+      "question": "Differentiate y = 4x³.",
+      "options": [
+        "4x²",
+        "7x²",
+        "12x²",
+        "12x³"
+      ],
+      "answerIndex": 2,
+      "explanation": "Using d(xⁿ)/dx = nxⁿ⁻¹, dy/dx = 4×3x² = 12x².",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q010",
+      "subjectId": "mathematics",
+      "topicId": "math-probability",
+      "question": "A fair die is thrown once. What is the probability of getting an even number?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answerIndex": 2,
+      "explanation": "Even outcomes are 2, 4 and 6: 3 favourable outcomes out of 6.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q011",
+      "subjectId": "physics",
+      "topicId": "phy-measurements",
+      "question": "Which instrument is most suitable for measuring the diameter of a thin wire accurately?",
+      "options": [
+        "Metre rule",
+        "Micrometer screw gauge",
+        "Measuring cylinder",
+        "Stopwatch"
+      ],
+      "answerIndex": 1,
+      "explanation": "A micrometer screw gauge is designed for small external diameters and thicknesses.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q012",
+      "subjectId": "physics",
+      "topicId": "phy-vectors",
+      "question": "Which of the following is a vector quantity?",
+      "options": [
+        "Mass",
+        "Temperature",
+        "Speed",
+        "Displacement"
+      ],
+      "answerIndex": 3,
+      "explanation": "Displacement has both magnitude and direction.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q013",
+      "subjectId": "physics",
+      "topicId": "phy-motion",
+      "question": "A body starts from rest and accelerates uniformly at 2 m s⁻² for 5 s. Find its final velocity.",
+      "options": [
+        "5 m s⁻¹",
+        "10 m s⁻¹",
+        "12 m s⁻¹",
+        "20 m s⁻¹"
+      ],
+      "answerIndex": 1,
+      "explanation": "v = u + at = 0 + (2×5) = 10 m s⁻¹.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q014",
+      "subjectId": "physics",
+      "topicId": "phy-work-energy",
+      "question": "A force of 10 N moves an object 4 m in the force direction. How much work is done?",
+      "options": [
+        "2.5 J",
+        "14 J",
+        "40 J",
+        "400 J"
+      ],
+      "answerIndex": 2,
+      "explanation": "Work = force × displacement = 10 × 4 = 40 J.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q015",
+      "subjectId": "physics",
+      "topicId": "phy-pressure",
+      "question": "A force of 200 N acts normally on an area of 0.5 m². Calculate the pressure.",
+      "options": [
+        "100 Pa",
+        "200 Pa",
+        "400 Pa",
+        "800 Pa"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pressure = force/area = 200/0.5 = 400 Pa.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q016",
+      "subjectId": "physics",
+      "topicId": "phy-gas-laws",
+      "question": "A fixed mass of gas is compressed at constant temperature. Which law describes the inverse relationship between pressure and volume?",
+      "options": [
+        "Charles’ law",
+        "Boyle’s law",
+        "Pressure law",
+        "Hooke’s law"
+      ],
+      "answerIndex": 1,
+      "explanation": "Boyle’s law states that pressure is inversely proportional to volume at constant temperature.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q017",
+      "subjectId": "physics",
+      "topicId": "phy-waves",
+      "question": "A wave has frequency 50 Hz and wavelength 2 m. What is its speed?",
+      "options": [
+        "25 m s⁻¹",
+        "52 m s⁻¹",
+        "100 m s⁻¹",
+        "200 m s⁻¹"
+      ],
+      "answerIndex": 2,
+      "explanation": "Wave speed v = fλ = 50 × 2 = 100 m s⁻¹.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q018",
+      "subjectId": "physics",
+      "topicId": "phy-refraction",
+      "question": "The bending of light as it passes from one transparent medium to another is called",
+      "options": [
+        "reflection",
+        "diffraction",
+        "refraction",
+        "dispersion"
+      ],
+      "answerIndex": 2,
+      "explanation": "Refraction is the change in direction caused by a change in light speed between media.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q019",
+      "subjectId": "physics",
+      "topicId": "phy-current-electricity",
+      "question": "A 12 V battery is connected across a 4 Ω resistor. What current flows?",
+      "options": [
+        "0.33 A",
+        "3 A",
+        "8 A",
+        "48 A"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ohm’s law: I = V/R = 12/4 = 3 A.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q020",
+      "subjectId": "physics",
+      "topicId": "phy-electronics",
+      "question": "A semiconductor diode is commonly used for",
+      "options": [
+        "rectification",
+        "lubrication",
+        "mechanical amplification",
+        "heat insulation"
+      ],
+      "answerIndex": 0,
+      "explanation": "A diode allows current mainly in one direction and is used for rectification.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q021",
+      "subjectId": "chemistry",
+      "topicId": "chem-separation",
+      "question": "Which method is most suitable for separating coloured dyes in ink?",
+      "options": [
+        "Filtration",
+        "Chromatography",
+        "Decantation",
+        "Sublimation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Chromatography separates components according to their different affinities for stationary and mobile phases.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q022",
+      "subjectId": "chemistry",
+      "topicId": "chem-combination",
+      "question": "How many moles are present in 18 g of water? (H=1, O=16)",
+      "options": [
+        "0.5 mol",
+        "1 mol",
+        "2 mol",
+        "18 mol"
+      ],
+      "answerIndex": 1,
+      "explanation": "Molar mass of H₂O = 18 g mol⁻¹, so n = 18/18 = 1 mol.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q023",
+      "subjectId": "chemistry",
+      "topicId": "chem-kinetic-gases",
+      "question": "At constant temperature, if the volume of a fixed mass of gas is halved, its pressure becomes",
+      "options": [
+        "half",
+        "twice",
+        "four times",
+        "unchanged"
+      ],
+      "answerIndex": 1,
+      "explanation": "Boyle’s law gives P₁V₁=P₂V₂, so halving volume doubles pressure.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q024",
+      "subjectId": "chemistry",
+      "topicId": "chem-atomic-bonding",
+      "question": "An atom has atomic number 11 and mass number 23. How many neutrons does it contain?",
+      "options": [
+        "11",
+        "12",
+        "23",
+        "34"
+      ],
+      "answerIndex": 1,
+      "explanation": "Number of neutrons = mass number − atomic number = 23 − 11 = 12.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q025",
+      "subjectId": "chemistry",
+      "topicId": "chem-solubility",
+      "question": "A solution that can dissolve more solute at a given temperature is",
+      "options": [
+        "saturated",
+        "supersaturated only",
+        "unsaturated",
+        "colloidal"
+      ],
+      "answerIndex": 2,
+      "explanation": "An unsaturated solution contains less than the maximum amount of dissolved solute at that temperature.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q026",
+      "subjectId": "chemistry",
+      "topicId": "chem-acids-bases",
+      "question": "What is the pH of a neutral aqueous solution at 25°C?",
+      "options": [
+        "0",
+        "5",
+        "7",
+        "14"
+      ],
+      "answerIndex": 2,
+      "explanation": "At 25°C, a neutral solution has equal H₃O⁺ and OH⁻ concentrations and pH 7.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q027",
+      "subjectId": "chemistry",
+      "topicId": "chem-redox",
+      "question": "Oxidation, in terms of electron transfer, is",
+      "options": [
+        "gain of electrons",
+        "loss of electrons",
+        "gain of neutrons",
+        "loss of protons"
+      ],
+      "answerIndex": 1,
+      "explanation": "Oxidation is loss of electrons; reduction is gain of electrons.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q028",
+      "subjectId": "chemistry",
+      "topicId": "chem-electrolysis",
+      "question": "During electrolysis, positively charged ions move towards the",
+      "options": [
+        "anode",
+        "cathode",
+        "electrolyte surface",
+        "salt bridge"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cations are attracted to the negatively charged cathode.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q029",
+      "subjectId": "chemistry",
+      "topicId": "chem-rates",
+      "question": "Which change generally increases the rate of a reaction between powdered marble and dilute acid?",
+      "options": [
+        "Lowering temperature",
+        "Using larger marble lumps",
+        "Increasing acid concentration",
+        "Removing the acid"
+      ],
+      "answerIndex": 2,
+      "explanation": "Higher concentration increases collision frequency and generally increases reaction rate.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q030",
+      "subjectId": "chemistry",
+      "topicId": "chem-organic",
+      "question": "The functional group present in alkanols is",
+      "options": [
+        "−COOH",
+        "−OH",
+        "−CHO",
+        "−NH₂"
+      ],
+      "answerIndex": 1,
+      "explanation": "Alkanols contain the hydroxyl functional group, −OH.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q031",
+      "subjectId": "english",
+      "topicId": "eng-comprehension",
+      "question": "A writer gives several facts and then expects the reader to reach a conclusion not directly stated. This is best described as",
+      "options": [
+        "inference",
+        "alliteration",
+        "punctuation",
+        "intonation"
+      ],
+      "answerIndex": 0,
+      "explanation": "An inference is a conclusion drawn from evidence and clues in a passage.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q032",
+      "subjectId": "english",
+      "topicId": "eng-comprehension",
+      "question": "The sentence “Although the road was flooded, the driver continued carefully” mainly expresses",
+      "options": [
+        "contrast",
+        "cause only",
+        "definition",
+        "repetition"
+      ],
+      "answerIndex": 0,
+      "explanation": "Although introduces a contrast between the flooded road and the driver’s decision to continue.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q033",
+      "subjectId": "english",
+      "topicId": "eng-lexis-structure",
+      "question": "Choose the correct word: “Neither of the boys _____ present.”",
+      "options": [
+        "were",
+        "are",
+        "was",
+        "have"
+      ],
+      "answerIndex": 2,
+      "explanation": "Neither is treated as singular in this construction: “Neither ... was”.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q034",
+      "subjectId": "english",
+      "topicId": "eng-lexis-structure",
+      "question": "The word closest in meaning to “reluctant” is",
+      "options": [
+        "eager",
+        "unwilling",
+        "careless",
+        "confident"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reluctant means unwilling or hesitant to do something.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q035",
+      "subjectId": "english",
+      "topicId": "eng-lexis-structure",
+      "question": "Choose the correctly punctuated sentence.",
+      "options": [
+        "Its raining, lets go.",
+        "It’s raining; let’s go.",
+        "Its’ raining; lets go.",
+        "It’s raining lets, go."
+      ],
+      "answerIndex": 1,
+      "explanation": "“It’s” means “it is”; “let’s” means “let us”. The semicolon correctly joins related clauses.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q036",
+      "subjectId": "english",
+      "topicId": "eng-oral-forms",
+      "question": "Which word contains the same vowel sound as the vowel in “seat”?",
+      "options": [
+        "sit",
+        "set",
+        "site",
+        "see"
+      ],
+      "answerIndex": 3,
+      "explanation": "“Seat” and “see” share the long /iː/ vowel sound.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q037",
+      "subjectId": "english",
+      "topicId": "eng-oral-forms",
+      "question": "A pair of words that rhyme must have",
+      "options": [
+        "the same meaning",
+        "the same final sound",
+        "the same spelling",
+        "the same number of syllables"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rhyming words share the same final sound, though spelling and meaning may differ.",
+      "source": "Original practice question (not an official JAMB past question)"
+    },
+    {
+      "id": "q038",
+      "subjectId": "english",
+      "topicId": "eng-oral-forms",
+      "question": "Emphatic stress is used mainly to",
+      "options": [
+        "change spelling",
+        "highlight a particular word or contrast",
+        "remove a syllable",
+        "show plural nouns"
+      ],
+      "answerIndex": 1,
+      "explanation": "Emphatic stress places extra prominence on a word to highlight or contrast information.",
+      "source": "Original practice question (not an official JAMB past question)"
+    }
+  ]
+}

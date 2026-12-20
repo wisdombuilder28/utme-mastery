@@ -1,0 +1,1609 @@
+{
+ "subject": "chemistry",
+ "source": "new_chemistry_syllabus_25c24aa179ca0b233009.pdf",
+ "note": "Verbatim extraction of the official JAMB syllabus PDF. Nothing added or reworded.",
+ "front": [
+  "CHEMISTRY",
+  "GENERAL OBJECTIVES",
+  "The aim of the Unified Tertiary Matriculation Examination (UTME) syllabus in Chemistry is to",
+  "prepare the candidates for the Board’s examination. It is designed to test their comprehension of the",
+  "course objectives, which are to:",
+  "(i) understand the basic principles and concepts in chemistry;",
+  "(ii) Interpret scientific data relating to chemistry;",
+  "(iii) deduce the relationships between chemistry and other sciences; and",
+  "(iv) apply the knowledge of chemistry to industry and everyday life.",
+  "DETAILED SYLLABUS"
+ ],
+ "sections": [],
+ "topics": [
+  {
+   "number": "1",
+   "title": "Separation of Mixtures and Purification of Chemical Substances",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "distinguish between pure and impure substances;"
+      },
+      {
+       "label": "(ii)",
+       "text": "use boiling and melting points as criteria for purity of chemical substances;"
+      },
+      {
+       "label": "(iii)",
+       "text": "distinguish between elements, compounds and mixture;"
+      },
+      {
+       "label": "(iv)",
+       "text": "differentiate between chemical and physical changes;"
+      },
+      {
+       "label": "(v)",
+       "text": "identify the properties of the components of a mixture;"
+      },
+      {
+       "label": "(vi)",
+       "text": "specify the principle involved in each separation method; and"
+      },
+      {
+       "label": "(vii)",
+       "text": "apply the basic principle of separation processes in everyday life."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Pure and impure substances"
+    },
+    {
+     "label": "(b)",
+     "text": "Boiling and melting points"
+    },
+    {
+     "label": "(c)",
+     "text": "Elements, compounds and mixtures"
+    },
+    {
+     "label": "(d)",
+     "text": "Chemical and physical changes"
+    },
+    {
+     "label": "(e)",
+     "text": "Separation processes: Evaporation, simple and fractional distillation, sublimation, filtration, crystallization, paper and column chromatography, simple and fractional crystallization, magnetization, decantation."
+    }
+   ]
+  },
+  {
+   "number": "2",
+   "title": "Chemical Combination",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "perform simple calculations involving formulae, equations/chemical composition and the mole concept;"
+      },
+      {
+       "label": "(ii)",
+       "text": "deduce the chemical laws from given expressions/statements/data;"
+      },
+      {
+       "label": "(iii)",
+       "text": "interpret graphical representations related to these laws; and"
+      },
+      {
+       "label": "(iv)",
+       "text": "deduce the stoichiometry of chemical reactions."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "",
+     "text": "Laws of definite, multiple and reciprocal proportions, law of conservation of matter, Gay Lussac’s law of combining volumes, Avogadro’s law; chemical symbols, formulae, equations and their uses, relative atomic mass based on 12C=12, the mole concept and Avogadro’s number and stoichiometry of reactions."
+    }
+   ]
+  },
+  {
+   "number": "3",
+   "title": "Kinetic Theory of Matter and Gas Laws",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "apply the theory to distinguish between solids, liquids and gases;"
+      },
+      {
+       "label": "(ii)",
+       "text": "deduce reasons for change of state;"
+      },
+      {
+       "label": "(iii)",
+       "text": "draw inferences based on molecular motion;"
+      },
+      {
+       "label": "(iv)",
+       "text": "deduce gas laws from given expressions/statements;"
+      },
+      {
+       "label": "(v)",
+       "text": "interpret graphical representations related to these laws; and"
+      },
+      {
+       "label": "(vi)",
+       "text": "perform simple calculations based on these laws, equations and relationships."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Phenomena to support the kinetic theory of matter using"
+    },
+    {
+     "label": "(i)",
+     "text": "melting,"
+    },
+    {
+     "label": "(ii)",
+     "text": "vapourization"
+    },
+    {
+     "label": "(iii)",
+     "text": "boiling"
+    },
+    {
+     "label": "(iv)",
+     "text": "freezing"
+    },
+    {
+     "label": "(v)",
+     "text": "condensation in terms of molecular motion and Brownian movement."
+    },
+    {
+     "label": "(b)",
+     "text": "(i) The laws of Boyle, Charles, Graham and Dalton (law of partial pressure); combined gas law, molar volume and atomicity of gases."
+    },
+    {
+     "label": "(ii)",
+     "text": "The ideal gas equation (PV = nRT)."
+    },
+    {
+     "label": "(iii)",
+     "text": "The relationship between vapour density of gases and the relative molecular mass."
+    }
+   ]
+  },
+  {
+   "number": "4",
+   "title": "Atomic Structure and Bonding",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "distinguish between atoms, molecules and ions;"
+      },
+      {
+       "label": "(ii)",
+       "text": "identify the contributions of these scientists to the development of the atomic structure;"
+      },
+      {
+       "label": "(iii)",
+       "text": "deduce the number of protons, neutrons and electrons from atomic and mass numbers of an atom;"
+      },
+      {
+       "label": "(iv)",
+       "text": "apply the rules guiding the arrangement of electrons in an atom;"
+      },
+      {
+       "label": "(v)",
+       "text": "identify common elements exhibiting isotopy;"
+      },
+      {
+       "label": "(vi)",
+       "text": "relate isotopy to mass number;"
+      },
+      {
+       "label": "(vii)",
+       "text": "perform simple calculations relating to isotopy;"
+      },
+      {
+       "label": "(viii)",
+       "text": "differentiate between the shapes of the orbitals;"
+      },
+      {
+       "label": "(ix)",
+       "text": "determine the number of electrons in s and p atomic orbitals;"
+      },
+      {
+       "label": "(x)",
+       "text": "relate atomic number to the position of an element on the periodic table;"
+      },
+      {
+       "label": "(xi)",
+       "text": "relate properties of groups of elements on the periodic table;"
+      },
+      {
+       "label": "(xii)",
+       "text": "identify reasons for variation in properties across the period and down the groups;"
+      },
+      {
+       "label": "(xiii)",
+       "text": "differentiate between the different types of bonding;"
+      },
+      {
+       "label": "(xiv)",
+       "text": "deduce bond types based on electron configurations;"
+      },
+      {
+       "label": "(xv)",
+       "text": "relate the nature of bonding to properties of compounds;"
+      },
+      {
+       "label": "(xvi)",
+       "text": "differentiate between the various shapes of molecules;"
+      },
+      {
+       "label": "xvii)",
+       "text": "distinguish between ordinary chemical reaction and nuclear reaction;"
+      },
+      {
+       "label": "(xviii)",
+       "text": "differentiate between natural and artificial radioactivity;"
+      },
+      {
+       "label": "(xix)",
+       "text": "compare the properties of the different types of nuclear radiations;"
+      },
+      {
+       "label": "(xx)",
+       "text": "compute simple calculations on the half-life of a radioactive material;"
+      },
+      {
+       "label": "(xxi)",
+       "text": "balance simple nuclear equation; and"
+      },
+      {
+       "label": "(xxii)",
+       "text": "identify the various applications of radioactivity."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "(i)The concept of atoms, molecules and ions, the works of Dalton, Millikan, Rutherford, Moseley, Thompson and Bohr."
+    },
+    {
+     "label": "(ii)",
+     "text": "Atomic structure, electron configuration, atomic number, mass number and isotopes; specific examples should be drawn from elements of atomic number 1 to 20."
+    },
+    {
+     "label": "(iii)",
+     "text": "Shapes of s and p orbitals."
+    },
+    {
+     "label": "(b)",
+     "text": "The periodic table and periodicity of elements, presentation of the periodic table with a view to recognizing families of elements e.g. alkali metals, halogens, the noble gases and transition metals. The variation of the following properties: ionization energy, ionic radii, electron affinity and electronegativity."
+    },
+    {
+     "label": "(c)",
+     "text": "Chemical bonding. Electrovalency and covalency, the electron configuration of elements and their tendency to attain the noble gas structure. Hydrogen bonding and metallic bonding as special types of electrovalency and covalency respectively; coordinate bond as a type of covalent bond as illustrated by complexes like [Fe(CN)6]3-, [Fe(CN)6]4-, [Cu(NH3)4]2+and [Ag(NH3)2]+; van der Waals’ forces should be mentioned as a special type of bonding forces."
+    },
+    {
+     "label": "(d)",
+     "text": "Shapes of simple molecules: linear ((H2, O2, C12, HCl and CO2), non-linear (H2O), tetrahedral; (CH4) and pyramidal (NH3)."
+    },
+    {
+     "label": "(e)",
+     "text": "Nuclear Chemistry:"
+    },
+    {
+     "label": "(i)",
+     "text": "Radioactivity – Types and properties of radiations"
+    },
+    {
+     "label": "(ii)",
+     "text": "Nuclear reactions. Simple equations, uses and applications of natural and artificial radioactivity."
+    }
+   ]
+  },
+  {
+   "number": "5",
+   "title": "Air",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "deduce reason (s) for the existence of air as a mixture;"
+      },
+      {
+       "label": "(ii)",
+       "text": "identify the principle involved in the separation of air components;"
+      },
+      {
+       "label": "(iii)",
+       "text": "deduce reasons for the variation in the composition of air in the environment; and"
+      },
+      {
+       "label": "(iv)",
+       "text": "specify the uses of some of the constituents of air."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "The natural gaseous constituents and their proportion in the air. – nitrogen, oxygen, water vapour, carbon (IV) oxide and the noble gases (argon and neon)."
+    },
+    {
+     "label": "(b)",
+     "text": "Air as a mixture and some uses of the noble gas."
+    }
+   ]
+  },
+  {
+   "number": "6",
+   "title": "Water",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "identify the various uses of water;"
+      },
+      {
+       "label": "(ii)",
+       "text": "identify the effects of dissolved atmospheric gases in water;"
+      },
+      {
+       "label": "(iii)",
+       "text": "distinguish between the properties of hard and soft water;"
+      },
+      {
+       "label": "(iv)",
+       "text": "determine the causes of hardness;"
+      },
+      {
+       "label": "(v)",
+       "text": "identify methods of removal of hardness;"
+      },
+      {
+       "label": "(vi)",
+       "text": "describe the processes involved in the treatment of water for town supply;"
+      },
+      {
+       "label": "(vii)",
+       "text": "distinguish between these phenomena; and"
+      },
+      {
+       "label": "(viii)",
+       "text": "identify the various compounds that exhibit these phenomena."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Water as a product of the combustion of hydrogen and its composition by volume."
+    },
+    {
+     "label": "(b)",
+     "text": "Water as a solvent, atmospheric gases dissolved in water and their biological significance."
+    },
+    {
+     "label": "(c)",
+     "text": "Hard and soft water: Temporary and permanent hardness and methods of softening hard water."
+    },
+    {
+     "label": "(d)",
+     "text": "Treatment of water for town supply."
+    },
+    {
+     "label": "(e)",
+     "text": "Water of crystallization, efflorescence, deliquescence and hygroscopy. Examples of the substances exhibiting these properties and their uses."
+    }
+   ]
+  },
+  {
+   "number": "6",
+   "title": "Solubility",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "distinguish between the different types of solutions;"
+      },
+      {
+       "label": "(ii)",
+       "text": "interpret solubility curves;"
+      },
+      {
+       "label": "(iii)",
+       "text": "calculate the amount of solute that can dissolve in a given amount of solvent at a given temperature;"
+      },
+      {
+       "label": "(iv)",
+       "text": "deduce that solubility is temperature-dependent;"
+      },
+      {
+       "label": "(v)",
+       "text": "relate nature of solvents to their uses;"
+      },
+      {
+       "label": "(vi)",
+       "text": "differentiate among true solutions, suspensions and colloids;"
+      },
+      {
+       "label": "(vii)",
+       "text": "compare the properties of a ‘true’ solution and a ‘false’ solution; and"
+      },
+      {
+       "label": "(viii)",
+       "text": "provide typical examples of suspensions and colloids."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Unsaturated, saturated and supersaturated solutions. Solubility curves and simple deductions from them, (solubility defined in terms of mole per dm3) and simple calculations."
+    },
+    {
+     "label": "(b)",
+     "text": "Solvents for fats, oil and paints and the use of such solvents for the removal of stains."
+    },
+    {
+     "label": "(c)",
+     "text": "True and False solutions (Suspensions and colloids): Properties and examples. Harmattan haze and water paints as examples of suspensions and fog, milk, aerosol spray, emulsion paints and rubber solution as examples of colloids."
+    }
+   ]
+  },
+  {
+   "number": "8",
+   "title": "Environmental Pollution",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "identify the different types of pollution and pollutants;"
+      },
+      {
+       "label": "(ii)",
+       "text": "specify different sources of pollutants;"
+      },
+      {
+       "label": "(iii)",
+       "text": "classify pollutants as biodegradable and non-biodegradable;"
+      },
+      {
+       "label": "(iv)",
+       "text": "specify the effects of pollution on the environment; and"
+      },
+      {
+       "label": "(v)",
+       "text": "identify measures for control of environmental pollution."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Sources and effects of pollutants."
+    },
+    {
+     "label": "(b)",
+     "text": "Air pollution: Examples of air pollutants such as H2S, CO, SO2, oxides of nitrogen, chlorofluorocarbons and dust."
+    },
+    {
+     "label": "(c)",
+     "text": "Water pollution Sewage and oil pollution should be known."
+    },
+    {
+     "label": "(d)",
+     "text": "Soil pollution: Oil spillage, biodegradable and non-biodegradable pollutants."
+    }
+   ]
+  },
+  {
+   "number": "9",
+   "title": "Acids, Bases and Salts",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "distinguish between the properties of acids and bases;"
+      },
+      {
+       "label": "(ii)",
+       "text": "identify the different types of acids and bases;"
+      },
+      {
+       "label": "(iii)",
+       "text": "determine the basicity of acids;"
+      },
+      {
+       "label": "(iv)",
+       "text": "differentiate between acidity and alkalinity using acid/base indicators;"
+      },
+      {
+       "label": "(v)",
+       "text": "identify the various methods of preparation of salts;"
+      },
+      {
+       "label": "(vi)",
+       "text": "classify different types of salts;"
+      },
+      {
+       "label": "(vii)",
+       "text": "relate degree of dissociation to strength of acids and bases;"
+      },
+      {
+       "label": "(viii)",
+       "text": "relate degree of dissociation to conductance;"
+      },
+      {
+       "label": "(ix)",
+       "text": "perform simple calculations on pH and pOH;"
+      },
+      {
+       "label": "(x)",
+       "text": "identify the appropriate acid-base indicator;"
+      },
+      {
+       "label": "(xi)",
+       "text": "interpret graphical representation of titration curves;"
+      },
+      {
+       "label": "(xii)",
+       "text": "perform simple calculations based on the mole concept;"
+      },
+      {
+       "label": "(xiii)",
+       "text": "balance equations for the hydrolysis of salts; and"
+      },
+      {
+       "label": "(xiv)",
+       "text": "deduce the properties (acidic, basic, neutral) of the resultant solution."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "General characteristics, properties and uses of acids, bases and salts. Acids/base indicators, basicity of acids; normal, acidic, basic and double salts. An acid defined as a substance whose aqueous solution furnishes H3O+ions or as a proton donor. Ethanoic, citric and tartaric acids as examples of naturally occurring organic acids, alums as examples of double salts, preparation of salts by neutralization, precipitation and action of acids on metals. Oxides and trioxocarbonate (IV) salts"
+    },
+    {
+     "label": "(b)",
+     "text": "Qualitative comparison of the conductance of molar solutions of strong and weak acids and bases, relationship between conductance and amount of ions present."
+    },
+    {
+     "label": "(c)",
+     "text": "pH and pOH scale; Simple calculations"
+    },
+    {
+     "label": "(d)",
+     "text": "Acid/base titrations."
+    },
+    {
+     "label": "(e)",
+     "text": "Hydrolysis of salts: Simple examples such as NH4Cl, AlCl3, Na2CO3and CH3COONa"
+    }
+   ]
+  },
+  {
+   "number": "10",
+   "title": "Oxidation and Reduction - Redox",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "identify the various forms of expressing oxidation and reduction;"
+      },
+      {
+       "label": "(ii)",
+       "text": "classify chemical reactions in terms of oxidation or reduction;"
+      },
+      {
+       "label": "(iii)",
+       "text": "balance redox reaction equations;"
+      },
+      {
+       "label": "(iv)",
+       "text": "deduce the oxidation number of chemical species;"
+      },
+      {
+       "label": "(v)",
+       "text": "compute the number of electron transfer in redox reactions;"
+      },
+      {
+       "label": "(vi)",
+       "text": "identify the name of redox species in a reaction"
+      },
+      {
+       "label": "(vii)",
+       "text": "distinguish between oxidizing and reducing agents in redox reactions;"
+      },
+      {
+       "label": "(viii)",
+       "text": "apply oxidation number in naming inorganic compounds; and"
+      },
+      {
+       "label": "(ix)",
+       "text": "relate reagents to their oxidizing and reducing abilities."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Oxidation in terms of the addition of oxygen or removal of hydrogen."
+    },
+    {
+     "label": "(b)",
+     "text": "Reduction as removal of oxygen or addition of hydrogen."
+    },
+    {
+     "label": "(c)",
+     "text": "Oxidation and reduction in terms of electron transfer."
+    },
+    {
+     "label": "(d)",
+     "text": "Use of oxidation numbers. Oxidation and reduction treated as change in oxidation number and use of oxidation numbers in balancing simple equations."
+    },
+    {
+     "label": "(e)",
+     "text": "IUPAC nomenclature of inorganic compounds using oxidation number."
+    },
+    {
+     "label": "(f)",
+     "text": "Tests for oxidizing and reducing agents."
+    }
+   ]
+  },
+  {
+   "number": "10",
+   "title": "Electrolysis",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "distinguish between electrolytes and non-electrolytes;"
+      },
+      {
+       "label": "(ii)",
+       "text": "perform calculations based on faraday as mole of electrons;"
+      },
+      {
+       "label": "(iii)",
+       "text": "identify suitable electrodes for different electrolytes;"
+      },
+      {
+       "label": "(iv)",
+       "text": "specify the chemical reactions at the electrodes;"
+      },
+      {
+       "label": "(v)",
+       "text": "determine the products at the electrodes;"
+      },
+      {
+       "label": "(vi)",
+       "text": "identify the factors that affect the products of electrolysis;"
+      },
+      {
+       "label": "(vii)",
+       "text": "specify the different areas of application of electrolysis;"
+      },
+      {
+       "label": "(viii)",
+       "text": "identify the various electrochemical cells;"
+      },
+      {
+       "label": "(ix)",
+       "text": "calculate electrode potentials using half-cell reaction equations;"
+      },
+      {
+       "label": "(x)",
+       "text": "determine the different areas of application of electrolytic processes; and"
+      },
+      {
+       "label": "(xi)",
+       "text": "identify methods used in protecting metals."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Electrolytes and non-electrolytes. Faraday’s laws of electrolysis."
+    },
+    {
+     "label": "(b)",
+     "text": "(i) Electrolysis of dilute H2SO4, aqueous CuSO4, CuC12 solution, dilute and concentrated NaC1 solutions and fused NaC1"
+    },
+    {
+     "label": "(ii)",
+     "text": "Factors affecting discharge of ions at the electrodes."
+    },
+    {
+     "label": "(c)",
+     "text": "Uses of electrolysis: Purification of metals e.g. copper and production of elements and compounds (Al, Na, O2, Cl2 and NaOH)."
+    },
+    {
+     "label": "(d)",
+     "text": "Electrochemical cells: Electrochemical series (K, Ca,Na, Mg, Al, Zn, Fe, Sn, Pb, H, Cu, Hg, Ag, Au,) half-cell reactions and electrode potentials. (Simple calculations only)."
+    },
+    {
+     "label": "(e)",
+     "text": "Corrosion as an electrolytic process, cathodic protection of metals, painting, electroplating and coating with grease or oil as ways of preventing iron from corrosion."
+    }
+   ]
+  },
+  {
+   "number": "12",
+   "title": "Energy Changes",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "determine the types of heat changes (∆H) in physical and chemical processes;"
+      },
+      {
+       "label": "(ii)",
+       "text": "interpret graphical representations of heat changes;"
+      },
+      {
+       "label": "(iii)",
+       "text": "relate the physical state of a substance to the degree of orderliness;"
+      },
+      {
+       "label": "(iv)",
+       "text": "determine the conditions for spontaneity of a reaction;"
+      },
+      {
+       "label": "(v)",
+       "text": "relate ∆H0, ∆S0 and ∆G0 as the driving forces for chemical reactions; and"
+      },
+      {
+       "label": "(vi)",
+       "text": "solve simple problems based on the relationships ∆Gѳ = ∆H0 - T∆S0"
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Energy changes(∆H) accompanying physical and chemical changes: dissolution of substances in/or reaction with water e.g. Na, NaOH, K, NH4Cl. Endothermic (+∆H) and exothermic (-∆H) reactions."
+    },
+    {
+     "label": "(b)",
+     "text": "Entropy as an order-disorder phenomenon: simple illustrations like mixing of gases and dissolution of salts."
+    },
+    {
+     "label": "(c)",
+     "text": "Spontaneity of reactions: ∆Gѳ = 0 as a criterion for equilibrium, ∆G greater or less than zero as a criterion for non-spontaneity or spontaneity respectively."
+    }
+   ]
+  },
+  {
+   "number": "13",
+   "title": "Rates of Chemical Reaction",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "identify the factors that affect the rates of a chemical reaction;"
+      },
+      {
+       "label": "(ii)",
+       "text": "determine the effects of temperature on the rate of reactions;"
+      },
+      {
+       "label": "(iii)",
+       "text": "examine the effect of concentration/pressure on the rate of a chemical reaction;"
+      },
+      {
+       "label": "(iv)",
+       "text": "describe how the rate of a chemical reaction is affected by surface area;"
+      },
+      {
+       "label": "(v)",
+       "text": "determine the types of catalysts suitable for different reactions and their effects;"
+      },
+      {
+       "label": "(vi)",
+       "text": "determine ways of moderating these effects in chemical reactions;"
+      },
+      {
+       "label": "(vii)",
+       "text": "interpret reaction rate curves;"
+      },
+      {
+       "label": "(viii)",
+       "text": "solve simple problems on the rate of reactions;"
+      },
+      {
+       "label": "(ix)",
+       "text": "relate the rate of reaction to the kinetic theory of matter."
+      },
+      {
+       "label": "(x)",
+       "text": "examine the significance of activation energy to chemical reactions; and"
+      },
+      {
+       "label": "(xi)",
+       "text": "deduce the value of activation energy (Ea) from reaction rate curves."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Elementary treatment of the following factors which can change the rate of a chemical reaction:"
+    },
+    {
+     "label": "(i)",
+     "text": "Temperature e.g. the reaction between HCl and Na2S2O3 or Mg and HCl"
+    },
+    {
+     "label": "(ii)",
+     "text": "Concentration/pressure e.g. the reaction between HCl and Na2S2O3, HCl and marble and the iodine clock reaction, for gaseous systems, pressure may be used as concentration term."
+    },
+    {
+     "label": "(iii)",
+     "text": "Surface area e.g. the reaction between marble and HCl with marble in"
+    },
+    {
+     "label": "(i)",
+     "text": "powdered form"
+    },
+    {
+     "label": "(ii)",
+     "text": "lumps of the same mass."
+    },
+    {
+     "label": "(iv)",
+     "text": "Catalyst e.g. the decomposition of H2O2 or KClO3 in the presence or absence of MnO2"
+    },
+    {
+     "label": "(b)",
+     "text": "Reaction rate curves."
+    },
+    {
+     "label": "(c)",
+     "text": "Activation energy Qualitative treatment of Arrhenius’ law and the collision theory, effect of light on some reactions. e.g. halogenation of alkanes"
+    }
+   ]
+  },
+  {
+   "number": "14",
+   "title": "Chemical Equilibra",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "identify the factors that affect the position of equilibrium of a chemical reaction;"
+      },
+      {
+       "label": "(ii)",
+       "text": "predict the effects of each factor on the position of equilibrium; and"
+      },
+      {
+       "label": "(iii)",
+       "text": "determine the effects of these factors on equilibrium constant."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "",
+     "text": "Reversible reactions and factors governing the equilibrium position. Dynamic equilibrium. Le Chatelier’s principle and equilibrium constant. Simple examples to include action of steam on iron and N2O4 2NO2. No calculation will be required."
+    }
+   ]
+  },
+  {
+   "number": "15",
+   "title": "Non-metals and Their Compounds",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "predict reagents for the laboratory and industrial preparation of these gases and their compounds;"
+      },
+      {
+       "label": "(ii)",
+       "text": "identify the properties of the gases and their compounds;"
+      },
+      {
+       "label": "(iii)",
+       "text": "compare the properties of these gases and their compounds;"
+      },
+      {
+       "label": "(iv)",
+       "text": "specify the uses of each gas and its compounds;"
+      },
+      {
+       "label": "(v)",
+       "text": "determine the specific test for each gas and its compounds;"
+      },
+      {
+       "label": "(vi)",
+       "text": "determine specific tests for Cl-, SO42-, SO32-, S2-,NH4+, NO3-, CO32-, HCO−3"
+      },
+      {
+       "label": "(vii)",
+       "text": "predict the reagents for preparation, properties and uses of HCl(g) and HCl(aq);"
+      },
+      {
+       "label": "(viii)",
+       "text": "identify the allotropes of oxygen;"
+      },
+      {
+       "label": "(ix)",
+       "text": "determine the significance of ozone to our environment;"
+      },
+      {
+       "label": "(x)",
+       "text": "classify the oxides of oxygen and their properties;"
+      },
+      {
+       "label": "(xi)",
+       "text": "identify the allotropes of sulphur and their uses;"
+      },
+      {
+       "label": "(xii)",
+       "text": "predict the reagents for preparation, properties and uses of SO2and H2S;"
+      },
+      {
+       "label": "(xiii)",
+       "text": "specify the preparations of H2SO4 and H2SO3, their properties and uses;"
+      },
+      {
+       "label": "(xiv)",
+       "text": "specify the laboratory and industrial preparation of NH3;"
+      },
+      {
+       "label": "(xv)",
+       "text": "identify the properties and uses of NH3;"
+      },
+      {
+       "label": "(xvi)",
+       "text": "identify reagents for the laboratory preparation of HNO3, its properties and uses;"
+      },
+      {
+       "label": "(xvii)",
+       "text": "specify the properties of N2O, NO, NO2 gases."
+      },
+      {
+       "label": "(xviii)",
+       "text": "examine the relevance of nitrogen cycle to the environment;"
+      },
+      {
+       "label": "(xix)",
+       "text": "identify allotropes of carbon;"
+      },
+      {
+       "label": "(xx)",
+       "text": "predict reagents for the laboratory preparation of CO2;"
+      },
+      {
+       "label": "(xxi)",
+       "text": "specify the properties of CO2 and its uses;"
+      },
+      {
+       "label": "(xxii)",
+       "text": "determine the reagents for the laboratory preparation of CO;"
+      },
+      {
+       "label": "(xxiii)",
+       "text": "predict the effects of CO on human;"
+      },
+      {
+       "label": "(xxiv)",
+       "text": "identify the different forms of coal;"
+      },
+      {
+       "label": "(xxv)",
+       "text": "determine their uses;"
+      },
+      {
+       "label": "(xxvi)",
+       "text": "specify the products of the destructive distillation of wood and coal; and"
+      },
+      {
+       "label": "(xxvii)",
+       "text": "specify the uses of coke and synthesis gas."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Hydrogen: commercial production from water gas and cracking of petroleum fractions, laboratory preparation, properties, uses and test for hydrogen."
+    },
+    {
+     "label": "(c)",
+     "text": "Halogens: Chlorine as a representative element of the halogen. Laboratory preparation, industrial preparation by electrolysis, properties and uses, e.g. water sterilization, bleaching, manufacture of HCl, plastics and insecticides. Hydrogen chloride and Hydrochloric acid: Preparation and properties. Chlorides and test for chlorides."
+    },
+    {
+     "label": "(c)",
+     "text": "Oxygen and Sulphur"
+    },
+    {
+     "label": "(i)",
+     "text": "Oxygen: Laboratory preparation, properties and uses. Commercial production from liquid air. Oxides: Acidic, basic, amphoteric and neutral, trioxygen (ozone) as an allotrope and the importance of ozone in the atmosphere."
+    },
+    {
+     "label": "(ii)",
+     "text": "Sulphur: Uses and allotropes: preparation of allotropes is not expected. Preparation, properties and uses of sulphur (IV) oxide, the reaction of SO2 with alkalis. Trioxosulphate (IV) acid and its salts, the effect of acids on salts of trioxosulphate (IV), Tetraoxosulphate (VI) acid: Commercial preparation (contact process only), properties as a dilute acid, an oxidizing and a dehydrating agents and uses. Test for SO42-. Hydrogen sulphide: Preparation and properties as a weak acid, reducing and precipitating agents. Test for S2-"
+    },
+    {
+     "label": "(d)",
+     "text": "Nitrogen:"
+    },
+    {
+     "label": "(i)",
+     "text": "Laboratory preparation"
+    },
+    {
+     "label": "(ii)",
+     "text": "Production from liquidair"
+    },
+    {
+     "label": "(iii)",
+     "text": "Ammonia: Laboratory and industrial preparations (Haber Process only), properties and uses, ammonium salts and their uses, oxidation of ammonia to nitrogen (IV) oxide and trioxonitrate (V) acid. Test for NH4+"
+    },
+    {
+     "label": "(iv)",
+     "text": "Trioxonitrate (V) acid: Laboratory preparation from ammonia; properties and uses. Trioxonitrate (V) salt-action of heat and uses. Test for NO3-"
+    },
+    {
+     "label": "(v)",
+     "text": "Oxides of nitrogen: Properties. The nitrogen cycle."
+    },
+    {
+     "label": "(e)",
+     "text": "Carbon:"
+    },
+    {
+     "label": "(i)",
+     "text": "Allotropes: Uses and properties"
+    },
+    {
+     "label": "(ii)",
+     "text": "Carbon (IV) oxide: Laboratory preparation, properties and uses. Action of heat on trioxocarbonate (IV) salts and test for CO32-"
+    },
+    {
+     "label": "(iii)",
+     "text": "Carbon (II) oxide: Laboratory preparation, properties including its effect on blood; sources of carbon (II) oxide to include charcoal, fire and exhaust fumes."
+    },
+    {
+     "label": "(iv)",
+     "text": "Coal: Different types, products obtained from destructive distillation of wood and coal."
+    },
+    {
+     "label": "(v)",
+     "text": "Coke: Gasification and uses. Manufacture of synthesis gas and uses."
+    }
+   ]
+  },
+  {
+   "number": "16",
+   "title": "Metals and their compounds",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "specify the general properties of metals;"
+      },
+      {
+       "label": "(ii)",
+       "text": "determine the method of extraction suitable for each metal;"
+      },
+      {
+       "label": "(iii)",
+       "text": "relate the methods of extraction to the properties for the metals;"
+      },
+      {
+       "label": "(iv)",
+       "text": "compare the chemical reactivities of the metals;"
+      },
+      {
+       "label": "(v)",
+       "text": "specify the uses of the metals;"
+      },
+      {
+       "label": "(vi)",
+       "text": "determine specific test for metallic ions;"
+      },
+      {
+       "label": "(vii)",
+       "text": "determine the process for the production of the compounds of these metals;"
+      },
+      {
+       "label": "(viii)",
+       "text": "compare the chemical reactivities of the compounds;"
+      },
+      {
+       "label": "(ix)",
+       "text": "specify the uses of these compounds;"
+      },
+      {
+       "label": "(x)",
+       "text": "specify the chemical composition of cement."
+      },
+      {
+       "label": "(xi)",
+       "text": "describe the method of purification of bauxite;"
+      },
+      {
+       "label": "(xii)",
+       "text": "specify the ores of tin;"
+      },
+      {
+       "label": "(xiii)",
+       "text": "relate the method of extraction to its properties;"
+      },
+      {
+       "label": "(xiv)",
+       "text": "specify the uses of tin;"
+      },
+      {
+       "label": "(xv)",
+       "text": "identify the general properties of the first transition metals;"
+      },
+      {
+       "label": "(xvi)",
+       "text": "deduce reasons for the specific properties of the transition metals;"
+      },
+      {
+       "label": "(xvii)",
+       "text": "determine the IUPAC names of simple transition metal complexes;"
+      },
+      {
+       "label": "(xviii)",
+       "text": "determine the suitable method of extraction of iron;"
+      },
+      {
+       "label": "(xix)",
+       "text": "specify the properties and uses of iron;"
+      },
+      {
+       "label": "(xx)",
+       "text": "identify the different forms of iron, their compositions, properties and uses;"
+      },
+      {
+       "label": "(xxi)",
+       "text": "identify the appropriate method of extraction of copper from its compounds;"
+      },
+      {
+       "label": "(xxii)",
+       "text": "relate the properties of copper and its compound to their uses;"
+      },
+      {
+       "label": "(xxiii)",
+       "text": "specify the method for the preparation of CuSO4;"
+      },
+      {
+       "label": "(xxiv)",
+       "text": "specify the constituents and uses of the various alloys mentioned; and"
+      },
+      {
+       "label": "(xxv)",
+       "text": "compare the properties and uses of alloys to pure metals."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "General properties of metals"
+    },
+    {
+     "label": "(b)",
+     "text": "Alkali metals e.g. sodium"
+    },
+    {
+     "label": "(i)",
+     "text": "Sodium hydroxide:- Production by electrolysis of brine, its action on aluminium, zinc and lead ions. Uses including precipitation of metallic hydroxides."
+    },
+    {
+     "label": "(ii)",
+     "text": "Sodium trioxocarbonate (IV) and sodium hydrogen trioxocarbonate (IV): Production by Solvay process, properties and uses, e.g. Na2CO3 in the manufacture of glass."
+    },
+    {
+     "label": "(iii)",
+     "text": "Sodium chloride: its occurrence in sea water and uses, the economic importance of sea water and the recovery of sodium chloride."
+    },
+    {
+     "label": "(c)",
+     "text": "Alkaline-earth metals, e.g. calcium; calcium oxide, calcium hydroxide and calcium trioxocarbonate (IV); Properties and uses. Preparation of calcium oxide from sea shells, the chemical composition of cement and the setting of mortar. Test for Ca2+."
+    },
+    {
+     "label": "(d)",
+     "text": "Aluminium Purification of bauxite, electrolytic extraction, properties and uses of aluminium and its compounds. Test for A13+"
+    },
+    {
+     "label": "(e)",
+     "text": "Tin Extraction from its ores. Properties and uses."
+    },
+    {
+     "label": "(f)",
+     "text": "Metals of the first transition series. Characteristic properties:"
+    },
+    {
+     "label": "(i)",
+     "text": "electron configuration"
+    },
+    {
+     "label": "(ii)",
+     "text": "oxidation states"
+    },
+    {
+     "label": "(iii)",
+     "text": "complex ion formation"
+    },
+    {
+     "label": "(iv)",
+     "text": "formation of coloured ions"
+    },
+    {
+     "label": "(v)",
+     "text": "catalysis"
+    },
+    {
+     "label": "(g)",
+     "text": "Iron Extraction from sulphide and oxide ores, properties and uses, different forms of iron and their properties and advantages of steel over iron. Test for Fe2+ and Fe3+"
+    },
+    {
+     "label": "(h)",
+     "text": "Copper Extraction from sulphide and oxide ores, properties and uses of copper. Preparation and uses of copper ( II ) Tetraoxosulphate (VI). Test for Cu2+"
+    },
+    {
+     "label": "(i)",
+     "text": "Alloy Steel, stainless steel, brass, bronze, type-metal, duralumin, soft solder, permallory and alnico (constituents and uses only)."
+    }
+   ]
+  },
+  {
+   "number": "17",
+   "title": "Organic Compounds",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "derive the name of organic compounds from their general formulae;"
+      },
+      {
+       "label": "(ii)",
+       "text": "relate the name of a compound to its structure;"
+      },
+      {
+       "label": "(iii)",
+       "text": "relate the tetravalency of carbon to its ability to form chains of compound (catenation);"
+      },
+      {
+       "label": "(iv)",
+       "text": "classify compounds according to their functional groups;"
+      },
+      {
+       "label": "(v)",
+       "text": "derive empirical formula and molecular formula, from given data;"
+      },
+      {
+       "label": "(vi)",
+       "text": "relate structure/functional groups to specific properties;"
+      },
+      {
+       "label": "(vii)",
+       "text": "derive various isomeric forms from a given formula;"
+      },
+      {
+       "label": "(viii)",
+       "text": "distinguish between the different types of isomerism;"
+      },
+      {
+       "label": "(ix)",
+       "text": "classify the various types of hydrocarbons;"
+      },
+      {
+       "label": "(x)",
+       "text": "distinguish each class of hydrocarbons by their properties;"
+      },
+      {
+       "label": "(xi)",
+       "text": "specify the uses of various hydrocarbons;"
+      },
+      {
+       "label": "(xii)",
+       "text": "identify crude oil as a complex mixture of hydrocarbons;"
+      },
+      {
+       "label": "(xiii)",
+       "text": "relate the fractions of hydrocarbons to their properties and uses;"
+      },
+      {
+       "label": "(xiv)",
+       "text": "relate transformation processes to quality improvement of the fractions;"
+      },
+      {
+       "label": "(xv)",
+       "text": "distinguish between various polymerization processes;"
+      },
+      {
+       "label": "(xvi)",
+       "text": "specify the process involved in vulcanization;"
+      },
+      {
+       "label": "(xvii)",
+       "text": "specify chemical test for terminal alkynes;"
+      },
+      {
+       "label": "(xviii)",
+       "text": "distinguish between aliphatic and aromatic hydrocarbons;"
+      },
+      {
+       "label": "(xix)",
+       "text": "relate the properties of benzene to its structure;"
+      },
+      {
+       "label": "(xx)",
+       "text": "compare the various classes of alkanols;"
+      },
+      {
+       "label": "(xxi)",
+       "text": "determine the processes involved in ethanol production;"
+      },
+      {
+       "label": "(xxii)",
+       "text": "examine the importance of ethanol as an alternative energy provider;"
+      },
+      {
+       "label": "(xxiii)",
+       "text": "distinguish the various classes of alkanols;"
+      },
+      {
+       "label": "(xxiv)",
+       "text": "differentiate between alkanals and alkanones;"
+      },
+      {
+       "label": "(xxv)",
+       "text": "compare the various types of alkanoic acids;"
+      },
+      {
+       "label": "(xxvi)",
+       "text": "identify natural sources of alkanoates;"
+      },
+      {
+       "label": "(xxvii)",
+       "text": "specify the methods for the production of soap, detergent and margarine;"
+      },
+      {
+       "label": "(xxviii)",
+       "text": "distinguish between detergent and soap;"
+      },
+      {
+       "label": "(xxix)",
+       "text": "compare the various classes of alkanamine;"
+      },
+      {
+       "label": "(xxx)",
+       "text": "identify the natural sources of carbohydrates;"
+      },
+      {
+       "label": "(xxxi)",
+       "text": "compare the various classes of carbohydrates;"
+      },
+      {
+       "label": "(xxxii)",
+       "text": "infer the products of hydrolysis and dehydration of carbohydrates;"
+      },
+      {
+       "label": "(xxxiii)",
+       "text": "determine the uses of carbohydrates;"
+      },
+      {
+       "label": "(xxxiv)",
+       "text": "specify the tests for simple sugars;"
+      },
+      {
+       "label": "(xxxv)",
+       "text": "identify the basic structure of proteins;"
+      },
+      {
+       "label": "(xxxvi)",
+       "text": "specify the methods and products of hydrolysis;"
+      },
+      {
+       "label": "(xxxvii)",
+       "text": "specify the various tests for proteins;"
+      },
+      {
+       "label": "(xxxviii)",
+       "text": "distinguish between natural and synthetic polymers;"
+      },
+      {
+       "label": "(xxxix)",
+       "text": "differentiate between addition and condensation polymerization processes;"
+      },
+      {
+       "label": "(xl)",
+       "text": "classify natural and commercial polymers and their uses; and"
+      },
+      {
+       "label": "(xli)",
+       "text": "distinguish between thermoplastics and thermosetting plastics."
+      }
+     ]
+    },
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "(i)",
+       "text": "classify chemical industries interms of products;"
+      },
+      {
+       "label": "(ii)",
+       "text": "identify raw materials for each industry;"
+      },
+      {
+       "label": "(iii)",
+       "text": "distinguish between fine and heavy chemicals;"
+      },
+      {
+       "label": "(iv)",
+       "text": "enumerate the relevance of each of these industries; and"
+      },
+      {
+       "label": "(v)",
+       "text": "relate industrial processes to biotechnology."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "",
+     "text": "An introduction to the tetravalency of carbon, the general formula, IUPAC nomenclature and the determination of empirical formula of each class of the organic compounds mentioned below."
+    },
+    {
+     "label": "(a)",
+     "text": "Aliphatic hydrocarbons"
+    },
+    {
+     "label": "(i)",
+     "text": "Alkanes Homologous series in relation to physical properties, substitution reaction and a few examples and uses of halogenated products. Isomerism: structural only (examples on isomerism should not go beyond six carbon atoms). Petroleum: composition, fractional distillation and major products; cracking and reforming, Petrochemicals – starting materials of organic syntheses, quality of petrol and meaning of octane number."
+    },
+    {
+     "label": "(ii)",
+     "text": "Alkenes Isomerism: structural and geometric isomerism, additional and polymerization reactions, polythene and synthetic rubber as examples of products of polymerization and its use in vulcanization."
+    },
+    {
+     "label": "(iii)",
+     "text": "Alkynes Ethyne – production from action of water on carbides, simple reactions and properties of ethyne."
+    },
+    {
+     "label": "(b)",
+     "text": "Aromatic hydrocarbons e.g. benzene -structure, properties and uses."
+    },
+    {
+     "label": "(c)",
+     "text": "Alkanols Primary, secondary, tertiary – production of ethanol by fermentation and from petroleum by-products. Local examples of fermentation and distillation, e.g. gin from palm wine and other local sources and glycerol as a polyhydric alkanol. Reactions of OH group – oxidation as a distinguishing test among primary, secondary and tertiary alkanols (Lucas test)."
+    },
+    {
+     "label": "(d)",
+     "text": "Alkanals and alkanones. Chemical test to distinguish between alkanals and alkanones."
+    },
+    {
+     "label": "(e)",
+     "text": "Alkanoic acids. Chemical reactions; neutralization and esterification, ethanedioic (oxalic) acid as an example of a dicarboxylic acid and benzene carboxylic acid as an example of an aromatic acid."
+    },
+    {
+     "label": "(f)",
+     "text": "Alkanoates Formation from alkanoic acids and alkanols – fats and oils as alkanoates. Saponification: Production of soap and margarine from alkanoates and distinction between detergents and soaps."
+    },
+    {
+     "label": "(g)",
+     "text": "Amines (Alkanamines) Primary, Secondary, and tertiary"
+    },
+    {
+     "label": "(h)",
+     "text": "Carbohydrates Classification – mono-, di- and polysacchari(dxexsi; composition, chemical tests for simple su(gxaxrisii and reaction with concentrated tetraoxosulphate (VI) acid. Hydrolysis o(fx complex sugars e.g. cellulose from cotton and starch from cassava, the uses of sugar and starch in the production of alcoholic beverages, pharmaceuticals and textiles."
+    },
+    {
+     "label": "(i)",
+     "text": "Proteins: Primary structures, hydrolysis and tests (Ninhydrin, Biuret, Millon’s and xanthoproteic) Enzymes and their functions."
+    },
+    {
+     "label": "(j)",
+     "text": "Polymers: Natural and synthetic rubber; addition and condensation polymerization. Methods of preparation, examples and uses. Thermoplastic and thermosetting plastics."
+    },
+    {
+     "label": "(k)",
+     "text": "Chemistry and Industry Chemical industries: Types, raw materials and relevance; Biotechnology."
+    }
+   ]
+  }
+ ],
+ "examStructure": [],
+ "recommendedTexts": [
+  "RECOMMENDED TEXTS",
+  "1. Ababio, O. Y. (2024).New School Chemistry for Senior Secondary Schools (Ninth edition),",
+  "Onitsha: Africana FIRST Publishers Limited.",
+  "2. Bajah, S.T.; Teibo, B. O., Onwu, G.; and Obikwere, A. Book 1 (1999).Senior Secondary Chemistry,",
+  "Books 2 and 3 (2000). Lagos: Longman.",
+  "3. Ojokuku, G. O. (2023). Understanding Chemistry for Schools and Colleges, (4th Edition),",
+  "Zaria: Press-On Chemresources.",
+  "4. Odesina, I. A. (2008).Essential: Chemistry for Senior Secondary Schools,(2nd Edition),Lagos:",
+  "Tonad Publishers Limited.",
+  "5. Uche, I. O. Adenuga, I. J. and Iwuagwu, S. L. (2003).Countdown to WASSCE/SSCE, NECO, JME Chemistry,",
+  "Ibadan: Evans."
+ ]
+}

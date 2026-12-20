@@ -1,0 +1,32 @@
+HOSTING UTME MASTERY (free, no backend)
+=======================================
+Why host it: Chrome only allows the microphone, installing as an app, and offline use on a secure (https) address. A hosted copy also gives you one permanent address.
+
+OPTION A - Cloudflare Pages (no Git; uses the zip)
+1. Make a free Cloudflare account (dash.cloudflare.com). In Chrome, turn on "Desktop site".
+2. Workers & Pages > Create application > Pages > Use direct upload.
+3. Name the project (for example utme-mastery). Upload the ZIP (or the extracted folder). Tap Deploy site.
+4. Open the address it shows (something like https://utme-mastery.pages.dev).
+Menus change. If you do not see "Use direct upload", look for "Pages" and "Direct Upload".
+
+OPTION B - GitHub Pages (with SPCK Editor)
+1. Make a free GitHub account and a PUBLIC repository (on a free account Pages needs a public repo).
+2. In SPCK: open this project, connect GitHub (it asks for a token), commit, then push to the repo's main branch.
+3. In GitHub: repo Settings > Pages > Source: Deploy from a branch > main > / (root) > Save.
+4. After about a minute the site is at https://YOUR-NAME.github.io/REPO-NAME/
+
+AFTER IT IS HOSTED
+1. Open the address in Chrome ONCE while online and wait about 10 seconds (this makes the offline copy).
+2. On Home, scroll to "Use it like an app". It should say "Offline copy ready".
+3. Tap Install app (or Chrome menu ⋮ > Install app / Add to Home screen).
+4. Turn on airplane mode and open the app from your home screen. It should work.
+
+MOVING YOUR PROGRESS (important)
+Progress belongs to the address you open the app from. A new address starts empty.
+1. In your OLD copy: tap "Back up progress" (bottom of Home). Keep the file.
+2. In the NEW hosted app: tap "Restore from backup" and choose that file.
+3. Voice notes are not in the backup. In the old copy, open each topic, tap the three dots on a voice note and Download it. In the new app use "Add audio file".
+
+UPDATING LATER
+Upload the new version the same way (same project name). The app picks it up the next time you open it with internet.
+Your hosted page is public to anyone who has the link, but your progress and voice notes never leave your phone.

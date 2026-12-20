@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Personal UTME 2027 syllabus, practice and mastery tracker">
+  <title>UTME Mastery</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="UTME Mastery">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand-button" id="home-button" aria-label="Go to dashboard">
+      <span class="brand-mark">U</span><span><strong>UTME MASTERY</strong><small>2027 · PERSONAL STUDY SYSTEM</small></span>
+    </button>
+  </header>
+
+  <main class="app-shell">
+    <section id="dashboard-view" class="view">
+      <section class="pager" aria-label="Overview. Swipe sideways for overall progress."><div class="slides" id="slides">
+      <article class="slide tracker" aria-label="Subjects and target">
+        <h1>Personal UTME Mastery Tracker</h1><p class="sub">2027 preparation · Personal use</p>
+        <div class="tiles" id="tiles"></div>
+        <div class="target"><span>Overall target</span><strong>350–380+</strong></div>
+        <p class="small-note">A target to measure preparation against, not a guaranteed score.</p>
+        <button type="button" class="hint" data-slide="1">Overall progress ›</button>
+      </article>
+      <article class="slide">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">YOUR 2027 UTME PLAN</p>
+          <h1>Study the syllabus.<br><span>Prove your mastery.</span></h1>
+          <p class="hero-text">A focused workspace for your four subjects. Work through the official topic sequence, check learning objectives, practise and track your test results.</p>
+          <div class="hero-tags"><span>4 subjects</span><span id="topic-count-tag">82 syllabus topics</span><span>Progress saved on this device</span></div>
+        </div>
+        <div class="hero-stat"><span class="stat-label">OVERALL MASTERY</span><strong id="overall-percent">0%</strong><span id="overall-count">0 of 83 topics mastered</span><div class="progress-track"><div id="overall-bar" class="progress-fill"></div></div><p class="small-note" id="overall-coverage"></p></div>
+      </div>
+      </article></div>
+      <div class="dots" id="dots"><button type="button" data-slide="0" class="on" aria-label="Subjects and target"></button><button type="button" data-slide="1" aria-label="Overall progress"></button></div></section>
+
+      <section class="section-block" id="plan">
+        <div class="section-title"><div><p class="eyebrow">TODAY</p><h2>Your study plan</h2></div><span class="muted" id="plan-days"></span></div>
+        <div class="plan-card">
+          <div class="plan-hours"><span>Daily study time</span><div><button type="button" class="step" data-hours="-0.5" aria-label="Less time">−</button><strong id="plan-hours">4 h</strong><button type="button" class="step" data-hours="0.5" aria-label="More time">+</button></div></div>
+          <div id="plan-rows"></div>
+          <p class="small-note" id="plan-pace"></p>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-title"><div><p class="eyebrow">YOUR SUBJECT COMBINATION</p><h2>Subjects</h2></div><span class="muted" id="topic-total-label">83 syllabus topics</span></div>
+        <div id="subject-grid" class="subject-grid"></div>
+      </section>
+
+      <section class="section-block dashboard-bottom">
+        <div class="section-title"><div><p class="eyebrow">KEEP MOVING</p><h2>Study overview</h2></div></div>
+        <div class="overview-grid">
+          <article class="overview-card"><span class="overview-icon">◷</span><div><strong id="learning-count">0</strong><span>Learning / practising</span></div></article>
+          <article class="overview-card"><span class="overview-icon">✓</span><div><strong id="mastered-count">0</strong><span>Topics mastered</span></div></article>
+          <article class="overview-card"><span class="overview-icon">✎</span><div><strong id="attempt-count">0</strong><span>Tests recorded</span></div></article>
+        </div>
+      </section>
+      <aside class="notice"><strong>Mastery rule:</strong> All objectives, two tests of 10+ questions at 90%+, then a passing revision test at least 7 days later. Built-in questions are original samples, not JAMB past questions.</aside>
+      <section class="data-card" id="install-card">
+        <h3>Use it like an app</h3>
+        <p id="install-status"></p>
+        <div class="data-actions"><button type="button" class="secondary-button" id="install-button" style="display:none">Install app</button></div>
+      </section>
+
+      <section class="data-card" id="data-card">
+        <h3>Protect your progress</h3>
+        <p>Your ticks, notes and test scores are stored only in this phone's browser. If browser data is cleared, or the address you open the app from changes, they disappear. A backup file brings everything back. Voice notes are kept separately on this phone and are not inside the backup file, so use Download on the ones you care about.</p>
+        <div class="data-actions"><button type="button" class="secondary-button" id="export-button">Back up progress</button><label class="secondary-button" for="import-file">Restore from backup</label><input id="import-file" type="file" accept="application/json" hidden></div>
+        <p class="small-note" id="backup-status"></p>
+      </section>
+    </section>
+
+    <section id="subject-view" class="view hidden">
+      <button class="back-link" id="subject-back">← Dashboard</button>
+      <div id="subject-header" class="subject-header"></div>
+      <div class="subject-tools">
+        <label class="search-wrap"><span>⌕</span><input id="topic-search" type="search" placeholder="Find a topic or subtopic"></label>
+        <select id="topic-filter" aria-label="Filter topics"><option value="all">All topics</option><option value="not-started">Not started</option><option value="learning">Learning</option><option value="practising">Practising</option><option value="mastered">Mastered</option></select>
+      </div>
+      <div id="topic-list" class="topic-list"></div>
+    </section>
+
+    <section id="topic-view" class="view hidden">
+      <button class="back-link" id="topic-back">← Subject syllabus</button>
+      <div id="topic-detail"></div>
+      <div class="detail-panel" id="notes-panel">
+        <h2>My notes and key points</h2>
+        <textarea id="topic-notes" class="notes-area" placeholder="Write the key points you want to remember: formulas, definitions, mistakes to avoid. One point per line works well."></textarea>
+        <div class="detail-actions"><button type="button" class="secondary-button" id="save-notes">Save notes</button></div>
+        <p class="small-note">Notes save automatically as you type, on this phone only. See all of them in the Notes tab.</p>
+        <h2 class="voice-h">Voice notes</h2>
+        <p class="small-note" id="voice-help"></p>
+        <div id="voice-list"></div>
+        <button type="button" class="rec-row" id="rec-button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span id="rec-label">Record a voice note</span><em id="rec-timer"></em></button>
+        <div class="voice-alt"><label class="clip-btn" for="clip-capture">Use phone recorder</label><label class="clip-btn" for="clip-file">Add audio file</label><input id="clip-capture" type="file" accept="audio/*" capture hidden><input id="clip-file" type="file" accept="audio/*" hidden></div>
+      </div>
+      <div id="topic-nav" class="topic-nav"></div>
+    </section>
+
+    <section id="notes-view" class="view hidden">
+      <div class="page-heading"><p class="eyebrow">YOUR KEY POINTS</p><h1>Notes</h1><p>Everything you wrote or recorded, by topic. Tap one to open that topic.</p></div>
+      <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="notes-search" type="search" placeholder="Search your notes" aria-label="Search your notes"></label>
+      <div id="notes-list"></div>
+    </section>
+
+    <section id="quiz-view" class="view hidden">
+      <button class="back-link" id="quiz-back">← Back to topic</button>
+      <div id="quiz-content"></div>
+    </section>
+
+    <section id="practice-view" class="view hidden">
+      <button class="back-link" id="practice-back">← Dashboard</button>
+      <div class="page-heading"><p class="eyebrow">PRACTICE</p><h1>Question bank</h1><p>Use these original sample questions to check understanding. They are not past JAMB questions.</p></div>
+      <div class="practice-filters"><select id="practice-subject"><option value="all">All subjects</option><option value="english">Use of English</option><option value="mathematics">Mathematics</option><option value="physics">Physics</option><option value="chemistry">Chemistry</option></select><button id="start-practice" class="primary-button">Start practice</button></div>
+      <div id="practice-info" class="practice-info"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="nav-item active" data-nav="dashboard"><span>⌂</span>Home</button>
+    <button class="nav-item" data-nav="practice"><span>▤</span>Practice</button>
+    <button class="nav-item" data-nav="notes"><span>✎</span>Notes</button>
+  </nav>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

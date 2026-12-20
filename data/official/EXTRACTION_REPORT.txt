@@ -1,0 +1,46 @@
+OFFICIAL SYLLABUS EXTRACTION REPORT
+Source: the four JAMB IBASS syllabus PDFs supplied by the student (2027 UTME).
+
+METHOD: text read directly from each PDF by word position (left column = topics/contents, right column = objectives). Only text VISIBLE on the rendered page is kept. Nothing was reworded, merged away or added.
+VERIFICATION: every letter and digit in the extracted JSON was compared with (1) pdfplumber visible text and (2) poppler pdftotext. Differences: none, apart from the page headers/footers and hidden fragments listed below.
+
+ENGLISH
+  pages 5 | official topics 3 | content items 26 | objective blocks 3 | objective items 12
+  topic numbers as printed: A, B, C
+  removed (headers/footers only): 198, 199, 200, 201, 202, OBJECTIVES ...
+  hidden text excluded (not visible on the page): none
+  numbering irregularities printed in the source: none
+  APP AUDIT (data/english.json): 3 topics | 16 objectives, 2 word-for-word official | 18 content lines, 2 word-for-word official
+
+MATHEMATICS
+  pages 7 | official topics 23 | content items 78 | objective blocks 23 | objective items 66
+  topic numbers as printed: 1, 2, 3, 4, 1, 2, 3, 4, 5, 6, 1, 2, 3, 4, 5, I, 2, 3, 1, 2, 3, 4, 5
+  removed (headers/footers only): OBJECTIVES, TOPICS/CONTENTS/NOTES
+  hidden text excluded (not visible on the page): [[2, 'i'], [2, 'v'], [2, '.'], [2, 'v'], [2, '.']]
+  numbering irregularities printed in the source: none
+  APP AUDIT (data/mathematics.json): 23 topics | 61 objectives, 5 word-for-word official | 76 content lines, 23 word-for-word official
+
+PHYSICS
+  pages 19 | official topics 39 | content items 339 | objective blocks 41 | objective items 300
+  topic numbers as printed: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39
+  removed (headers/footers only): 172, 173, 174, 175, 176, 177 ...
+  hidden text excluded (not visible on the page): [[13, 'v']]
+  numbering irregularities printed in the source: ["topic 12 'Temperature and Its Measurem' block 1: labels [1, 2, 3, 4, 6]", "topic 17 'Vapours' block 1: labels [1, 2, 3, 4, 6, 7]", "topic 22 'Characteristics of Sound Wav' block 1: labels [1, 2, 3, 4, 4, 6]"]
+  APP AUDIT (data/physics.json): 39 topics | 148 objectives, 6 word-for-word official | 211 content lines, 51 word-for-word official
+
+CHEMISTRY
+  pages 13 | official topics 17 | content items 117 | objective blocks 18 | objective items 216
+  topic numbers as printed: 1, 2, 3, 4, 5, 6, 6, 8, 9, 10, 10, 12, 13, 14, 15, 16, 17
+  removed (headers/footers only): 40, 41, 42, 43, 44, 45 ...
+  hidden text excluded (not visible on the page): [[12, 'i'], [12, ')'], [12, ')'], [12, '('], [12, 'x'], [12, 'x'], [12, 'i'], [12, 'v'], [12, ')'], [12, 'x'], [12, 'v'], [12, ')']]
+  numbering irregularities printed in the source: none
+  APP AUDIT (data/chemistry.json): 18 topics | 92 objectives, 0 word-for-word official | 109 content lines, 16 word-for-word official
+
+TOTAL objectives: official 594 vs app 317.
+
+NOTES ON THE SOURCE (kept exactly as printed)
+- Chemistry numbers topics 6 and 10 twice (so 7 and 11 are skipped). "Chemistry and Industry" is printed as 17(k) with its own objectives.
+- Physics and Chemistry have NO section groupings in the official syllabus. Groupings in the app's older files are not official.
+- English exam structure lists Section A as (a), (c), (d): no (b). Section A = 25 questions, B = 25, C = 10 (total 60).
+- Chemical formulas lose subscripts/superscripts in plain text (e.g. SO4 2-).
+- Topic and item structure was detected automatically; the wording is exact but please spot-check structure against the PDFs.

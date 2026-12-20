@@ -1,0 +1,3146 @@
+{
+ "subject": "physics",
+ "source": "Physics_edited_65b8f641c277efa3d4c8.pdf",
+ "note": "Verbatim extraction of the official JAMB syllabus PDF. Nothing added or reworded.",
+ "front": [
+  "PHYSICS",
+  "GENERAL OBJECTIVES",
+  "The aim of the Unified Tertiary Matriculation Examination (UTME) syllabus in Physics is",
+  "to prepare the candidates for the Board’s examination. It is designed to test their",
+  "achievement of the course objectives, which are to:",
+  "(1) sustain their interest in physics;",
+  "(2) develop attitude relevant to physics that encourage accuracy, precision and",
+  "objectivity;",
+  "(3) interpret physical phenomena, laws, definitions, concepts and other theories;",
+  "(4) demonstrate the ability to solve correctly physics problems using relevant theories",
+  "and concepts.",
+  "DETAILED SYLLABUS"
+ ],
+ "sections": [],
+ "topics": [
+  {
+   "number": "1",
+   "title": "MEASUREMENTS AND UNITS",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify the units of length, area and volume;"
+      },
+      {
+       "label": "ii.",
+       "text": "use different measuring instruments;"
+      },
+      {
+       "label": "iii.",
+       "text": "determine the lengths, surface areas and volume of regular and irregular bodies;"
+      },
+      {
+       "label": "iv.",
+       "text": "identify the unit of mass;"
+      },
+      {
+       "label": "v.",
+       "text": "use simple beam balance, e.g Buchart’s balance and chemical balance;"
+      },
+      {
+       "label": "vi.",
+       "text": "identify the unit of time;"
+      },
+      {
+       "label": "vii.",
+       "text": "use different time-measuring devices;"
+      },
+      {
+       "label": "viii.",
+       "text": "relate the fundamental physical quantities to their units;"
+      },
+      {
+       "label": "ix.",
+       "text": "deduce the units of derived physical quantities;"
+      },
+      {
+       "label": "x.",
+       "text": "determine the dimensions of physical quantities;"
+      },
+      {
+       "label": "xi.",
+       "text": "use the dimensions to determine the units of physical quantities;"
+      },
+      {
+       "label": "xii.",
+       "text": "test the homogeneity of an equation;"
+      },
+      {
+       "label": "xiii.",
+       "text": "determine the accuracy of measuring instruments;"
+      },
+      {
+       "label": "xiv.",
+       "text": "estimate simple errors;"
+      },
+      {
+       "label": "xv.",
+       "text": "express measurements in standard form."
+      }
+     ]
+    },
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "use strings, meter ruler and engineering calipers, vernier calipers and micrometer, screw guage;"
+      },
+      {
+       "label": "ii.",
+       "text": "note the degree of accuracy;"
+      },
+      {
+       "label": "iii.",
+       "text": "identify distance travel in a specified direction;"
+      },
+      {
+       "label": "iv.",
+       "text": "use compass and protractor to locate points/directions;"
+      },
+      {
+       "label": "v.",
+       "text": "use Cartesians systems to locate positions in x-y plane;"
+      },
+      {
+       "label": "vi.",
+       "text": "plot graph and draw inference from the graph."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Length, area and volume: Metre rule, Venier calipers Micrometer Screw-guage, measuring cylinder."
+    },
+    {
+     "label": "(b)",
+     "text": "Mass"
+    },
+    {
+     "label": "(i)",
+     "text": "unit of mass;"
+    },
+    {
+     "label": "(ii)",
+     "text": "use of simple beam balance;"
+    },
+    {
+     "label": "(iii)",
+     "text": "concept of beam balance."
+    },
+    {
+     "label": "(c)",
+     "text": "Time"
+    },
+    {
+     "label": "(i)",
+     "text": "unit of time;"
+    },
+    {
+     "label": "(ii)",
+     "text": "time-measuring devices."
+    },
+    {
+     "label": "(d)",
+     "text": "Fundamental physical quantities"
+    },
+    {
+     "label": "(e)",
+     "text": "Derived physical quantities and their units"
+    },
+    {
+     "label": "(i)",
+     "text": "Combinations of fundamental quantities and determination of their units;"
+    },
+    {
+     "label": "(f)",
+     "text": "Dimensions"
+    },
+    {
+     "label": "(i)",
+     "text": "definition of dimensions"
+    },
+    {
+     "label": "(ii)",
+     "text": "simple examples"
+    },
+    {
+     "label": "(g)",
+     "text": "Limitations of experimental measurements"
+    },
+    {
+     "label": "(i)",
+     "text": "accuracy of measuring instruments;"
+    },
+    {
+     "label": "(ii)",
+     "text": "simple estimation of errors;"
+    },
+    {
+     "label": "(iii)",
+     "text": "significant figures;"
+    },
+    {
+     "label": "(iv)",
+     "text": "standard form."
+    },
+    {
+     "label": "(h)",
+     "text": "Measurement, position, distance and displacement"
+    },
+    {
+     "label": "(i)",
+     "text": "concept of displacement;"
+    },
+    {
+     "label": "(ii)",
+     "text": "distinction between distance and displacement;"
+    },
+    {
+     "label": "(iii)",
+     "text": "concept of position and coordinates;"
+    },
+    {
+     "label": "(iv)",
+     "text": "frame of reference."
+    }
+   ]
+  },
+  {
+   "number": "2",
+   "title": "Scalars and Vectors",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "distinguish between scalar and vector quantities;"
+      },
+      {
+       "label": "ii.",
+       "text": "give examples of scalar and vector quantities;"
+      },
+      {
+       "label": "iii.",
+       "text": "determine the resultant of two or more vectors;"
+      },
+      {
+       "label": "iv.",
+       "text": "determine relative velocity;"
+      },
+      {
+       "label": "v.",
+       "text": "resolve vectors into two perpendicular components;"
+      },
+      {
+       "label": "vi.",
+       "text": "use graphical methods to solve vector problems."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "definition of scalar and vector quantities;"
+    },
+    {
+     "label": "(ii)",
+     "text": "examples of scalar and vector quantities;"
+    },
+    {
+     "label": "(iii)",
+     "text": "relative velocity;"
+    },
+    {
+     "label": "(iv)",
+     "text": "resolution of vectors into two perpendicular directions including graphical methods of solution."
+    }
+   ]
+  },
+  {
+   "number": "3",
+   "title": "Motion",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to;",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify different types of motion;"
+      },
+      {
+       "label": "ii.",
+       "text": "solve numerical problem on collinear motion;"
+      },
+      {
+       "label": "iii.",
+       "text": "identify force as cause of motion;"
+      },
+      {
+       "label": "iv.",
+       "text": "identify push and pull as forms of force;"
+      },
+      {
+       "label": "v.",
+       "text": "identify electric and magnetic attractions, gravitational pull as forms of field forces;"
+      },
+      {
+       "label": "vi.",
+       "text": "differentiate between speed, velocity and acceleration;"
+      },
+      {
+       "label": "vii.",
+       "text": "deduce equations of uniformly accelerated motion;"
+      },
+      {
+       "label": "viii.",
+       "text": "solve problems of motion under gravity;"
+      },
+      {
+       "label": "ix.",
+       "text": "interpret distance-time graph and velocity-time graph;"
+      },
+      {
+       "label": "x.",
+       "text": "compute instantaneous velocity and acceleration;"
+      },
+      {
+       "label": "xi.",
+       "text": "establish expressions for the range, maximum height and time of flight of projectiles, rockets, missiles"
+      },
+      {
+       "label": "xii.",
+       "text": "solve problems involving projectile motion;"
+      },
+      {
+       "label": "xiii.",
+       "text": "solve numerical problems involving impulse and momentum;"
+      },
+      {
+       "label": "xiv.",
+       "text": "interpretation of area under force – time graph;"
+      },
+      {
+       "label": "xv.",
+       "text": "interpret Newton’s laws of motion;"
+      },
+      {
+       "label": "xvi.",
+       "text": "compare inertia, mass and force;"
+      },
+      {
+       "label": "xvii.",
+       "text": "deduce the relationship between mass and acceleration;"
+      },
+      {
+       "label": "xviii.",
+       "text": "interpret the law of conservation of linear momentum and application;"
+      },
+      {
+       "label": "xix.",
+       "text": "establish expression for angular velocity, angular acceleration and centripetal force;"
+      },
+      {
+       "label": "xx.",
+       "text": "solve numerical problems involving motion in a circle;"
+      },
+      {
+       "label": "xxi.",
+       "text": "establish the relationship between period and frequency;"
+      },
+      {
+       "label": "xxii.",
+       "text": "analyse the energy changes occurring during S.H.M;"
+      },
+      {
+       "label": "xxiii.",
+       "text": "identify different types of forced vibration;"
+      },
+      {
+       "label": "xxiv.",
+       "text": "enumerate applications of resonance."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Types of motion: translational, oscillatory, rotational, spin and random"
+    },
+    {
+     "label": "(b)",
+     "text": "Relative motion"
+    },
+    {
+     "label": "(c)",
+     "text": "Causes of motion"
+    },
+    {
+     "label": "(d)",
+     "text": "Types of force"
+    },
+    {
+     "label": "(i)",
+     "text": "contact"
+    },
+    {
+     "label": "(ii)",
+     "text": "force field"
+    },
+    {
+     "label": "(e)",
+     "text": "linear motion"
+    },
+    {
+     "label": "(i)",
+     "text": "speed, velocity and acceleration;"
+    },
+    {
+     "label": "(ii)",
+     "text": "equations of uniformly accelerated motion;"
+    },
+    {
+     "label": "(iii)",
+     "text": "motion under gravity;"
+    },
+    {
+     "label": "(iv)",
+     "text": "distance-time graph and velocity time graph;"
+    },
+    {
+     "label": "(v)",
+     "text": "instantaneous velocity and acceleration."
+    },
+    {
+     "label": "(f)",
+     "text": "Projectiles:"
+    },
+    {
+     "label": "(i)",
+     "text": "calculation of range, maximum height and time of flight from the ground and a height;"
+    },
+    {
+     "label": "(ii)",
+     "text": "applications of projectile motion."
+    },
+    {
+     "label": "(g)",
+     "text": "Newton’s laws of motion:"
+    },
+    {
+     "label": "(i)",
+     "text": "inertia, mass and force;"
+    },
+    {
+     "label": "(ii)",
+     "text": "relationship between mass and acceleration;"
+    },
+    {
+     "label": "(iii)",
+     "text": "impulse and momentum;"
+    },
+    {
+     "label": "(iv)",
+     "text": "force – time graph;"
+    },
+    {
+     "label": "(v)",
+     "text": "conservation of linear momentum (Coefficient of restitution not necessary)."
+    },
+    {
+     "label": "(h)",
+     "text": "Motion in a circle:"
+    },
+    {
+     "label": "(i)",
+     "text": "angular velocity and angular acceleration;"
+    },
+    {
+     "label": "(ii)",
+     "text": "centripetal and centrifugal forces;"
+    },
+    {
+     "label": "(iii)",
+     "text": "applications."
+    },
+    {
+     "label": "(i)",
+     "text": "Simple Harmonic Motion (S.H.M):"
+    },
+    {
+     "label": "(i)",
+     "text": "definition and explanation of simple harmonic motion;"
+    },
+    {
+     "label": "(ii)",
+     "text": "examples of systems that execute S.H.M;"
+    },
+    {
+     "label": "(iii)",
+     "text": "period, frequency and amplitude of S.H.M;"
+    },
+    {
+     "label": "(iv)",
+     "text": "velocity and acceleration of S.H.M;"
+    },
+    {
+     "label": "(iii)",
+     "text": "simple treatment of energy change in S.H.M;"
+    },
+    {
+     "label": "(iv)",
+     "text": "force vibration and resonance (simple treatment)."
+    }
+   ]
+  },
+  {
+   "number": "4",
+   "title": "Gravitational field",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify the expression for gravitational force between two bodies;"
+      },
+      {
+       "label": "ii.",
+       "text": "apply Newton’s law of universal gravitation;"
+      },
+      {
+       "label": "iii.",
+       "text": "give examples of conservative and non-conservative fields;"
+      },
+      {
+       "label": "iv.",
+       "text": "deduce the expression for gravitational field potentials;"
+      },
+      {
+       "label": "v.",
+       "text": "identify the causes of variation of g on the earth’s surface;"
+      },
+      {
+       "label": "vi.",
+       "text": "differentiate between mass and weight;"
+      },
+      {
+       "label": "vii.",
+       "text": "determine escape velocity."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "Newton’s law of universal gravitation;"
+    },
+    {
+     "label": "(ii)",
+     "text": "gravitational potential;"
+    },
+    {
+     "label": "(iii)",
+     "text": "conservative and non-conservative fields;"
+    },
+    {
+     "label": "(iv)",
+     "text": "acceleration due to gravity;"
+    },
+    {
+     "label": "(v)",
+     "text": "variation of g on the earth’s surface;"
+    },
+    {
+     "label": "(vi)",
+     "text": "distinction between mass and weight escape velocity;"
+    },
+    {
+     "label": "(vii)",
+     "text": "parking orbit and weightlessness."
+    }
+   ]
+  },
+  {
+   "number": "5",
+   "title": "Equilibrium of Forces",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "apply the conditions for the equilibrium of coplanar forces to solve problems;"
+      },
+      {
+       "label": "ii.",
+       "text": "use triangle and polygon laws of forces to solve equilibrium problems;"
+      },
+      {
+       "label": "iii.",
+       "text": "use Lami’s theorem to solve problems;"
+      },
+      {
+       "label": "iv.",
+       "text": "analyse the principle of moment of a force;"
+      },
+      {
+       "label": "v.",
+       "text": "determine moment of a force and couple;"
+      },
+      {
+       "label": "vi.",
+       "text": "describe some applications of moment of a force and couple;"
+      },
+      {
+       "label": "vii.",
+       "text": "apply the conditions for the equilibrium of rigid bodies to solve problems;"
+      },
+      {
+       "label": "viii.",
+       "text": "resolve forces into two perpendicular directions;"
+      },
+      {
+       "label": "ix.",
+       "text": "determine the resultant and equilibrant of forces;"
+      },
+      {
+       "label": "x.",
+       "text": "differentiate between stable, unstable and neutral equilibra."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "equilibrium of particles:"
+    },
+    {
+     "label": "(i)",
+     "text": "equilibrium of coplanar forces;"
+    },
+    {
+     "label": "(ii)",
+     "text": "triangles and polygon of forces;"
+    },
+    {
+     "label": "(iii)",
+     "text": "Lami’s theorem."
+    },
+    {
+     "label": "(b)",
+     "text": "principles of moments"
+    },
+    {
+     "label": "(i)",
+     "text": "moment of a force;"
+    },
+    {
+     "label": "(ii)",
+     "text": "simple treatment and moment of a couple (torque);"
+    },
+    {
+     "label": "(iii)",
+     "text": "applications."
+    },
+    {
+     "label": "(c)",
+     "text": "conditions for equilibrium of rigid bodies under the action of parallel and non-parallel forces"
+    },
+    {
+     "label": "(i)",
+     "text": "resolution and composition of forces in two perpendicular directions;"
+    },
+    {
+     "label": "(ii)",
+     "text": "resultant and equilibrant."
+    },
+    {
+     "label": "(d)",
+     "text": "centre of gravity and stability"
+    },
+    {
+     "label": "(i)",
+     "text": "stable, unstable and neutral equilibra."
+    }
+   ]
+  },
+  {
+   "number": "6",
+   "title": "(a) Work, Energy and Power",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "differentiate between work, energy and power;"
+      },
+      {
+       "label": "ii.",
+       "text": "compare different forms of energy, giving examples;"
+      },
+      {
+       "label": "iii.",
+       "text": "apply the principle of conservation of energy;"
+      },
+      {
+       "label": "iv.",
+       "text": "examine the transformation between different forms of energy;"
+      },
+      {
+       "label": "v.",
+       "text": "interpret the area under the force –distance curve."
+      },
+      {
+       "label": "vi.",
+       "text": "solve numerical problems in work, energy and power."
+      }
+     ]
+    },
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "itemize the sources of energy;"
+      },
+      {
+       "label": "ii.",
+       "text": "distinguish between renewable and non-renewable energy, examples should be given;"
+      },
+      {
+       "label": "iii.",
+       "text": "identify methods of energy transition;"
+      },
+      {
+       "label": "iv.",
+       "text": "explain the importance of energy in the development of the society;"
+      },
+      {
+       "label": "v.",
+       "text": "analyze the effect of energy use to the environment;"
+      },
+      {
+       "label": "vi.",
+       "text": "identify the impact of energy on the environment;"
+      },
+      {
+       "label": "vii.",
+       "text": "identify energy sources that are friendly or hazardous to the environment;"
+      },
+      {
+       "label": "viii.",
+       "text": "identify energy uses in their immediate environment;"
+      },
+      {
+       "label": "ix.",
+       "text": "suggests ways of safe energy use"
+      },
+      {
+       "label": "x.",
+       "text": "state different forms of energy conversion."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "definition of work, energy and power;"
+    },
+    {
+     "label": "(ii)",
+     "text": "forms of energy;"
+    },
+    {
+     "label": "(iii)",
+     "text": "conservation of energy;"
+    },
+    {
+     "label": "(iv)",
+     "text": "qualitative treatment between different forms of energy;"
+    },
+    {
+     "label": "(v)",
+     "text": "interpretation of area under the force-distance curve."
+    },
+    {
+     "label": "(b)",
+     "text": "Energy and society"
+    },
+    {
+     "label": "(i)",
+     "text": "sources of energy;"
+    },
+    {
+     "label": "(ii)",
+     "text": "renewable and non-renewable energy e.g. coal, crude oil, sun, wind etc.;"
+    },
+    {
+     "label": "(iii)",
+     "text": "uses of energy;"
+    },
+    {
+     "label": "(iv)",
+     "text": "energy and development;"
+    },
+    {
+     "label": "(v)",
+     "text": "energy diversification;"
+    },
+    {
+     "label": "(vi)",
+     "text": "environmental impact of energy e.g. global warming, greenhouse effect and spillage;"
+    },
+    {
+     "label": "(vii)",
+     "text": "energy crises;"
+    },
+    {
+     "label": "(viii)",
+     "text": "conversion of energy;"
+    },
+    {
+     "label": "(ix)",
+     "text": "devices used in energy production."
+    },
+    {
+     "label": "(c)",
+     "text": "Dams and energy production"
+    },
+    {
+     "label": "(i)",
+     "text": "location of dams"
+    },
+    {
+     "label": "(ii)",
+     "text": "energy production"
+    },
+    {
+     "label": "(d)",
+     "text": "nuclear energy"
+    },
+    {
+     "label": "(e)",
+     "text": "solar energy"
+    },
+    {
+     "label": "(i)",
+     "text": "solar collector;"
+    },
+    {
+     "label": "(ii)",
+     "text": "solar panel for energy supply."
+    }
+   ]
+  },
+  {
+   "number": "7",
+   "title": "Friction",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "differentiate between static and dynamic friction;"
+      },
+      {
+       "label": "ii.",
+       "text": "determine the coefficient of limiting friction;"
+      },
+      {
+       "label": "iii.",
+       "text": "compare the advantages and disadvantages of friction;"
+      },
+      {
+       "label": "iv.",
+       "text": "suggest ways by which friction can be reduced;"
+      },
+      {
+       "label": "v.",
+       "text": "analyse factors that affect viscosity and terminal velocity;"
+      },
+      {
+       "label": "vi.",
+       "text": "apply Stoke’s law."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "static and dynamic friction;"
+    },
+    {
+     "label": "(ii)",
+     "text": "coefficient of limiting friction and its determination;"
+    },
+    {
+     "label": "(iii)",
+     "text": "advantages and disadvantages of friction"
+    },
+    {
+     "label": "(iv)",
+     "text": "reduction of friction;"
+    },
+    {
+     "label": "(v)",
+     "text": "qualitative treatment of viscosity and terminal velocity;"
+    },
+    {
+     "label": "(vi)",
+     "text": "Stoke’s law."
+    }
+   ]
+  },
+  {
+   "number": "8",
+   "title": "Simple Machines",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify different types of simple machines;"
+      },
+      {
+       "label": "ii.",
+       "text": "solve problems involving simple machines."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "definition of simple machines;"
+    },
+    {
+     "label": "(ii)",
+     "text": "types of machines;"
+    },
+    {
+     "label": "(iii)",
+     "text": "mechanical advantage, velocity ratio and efficiency of machines."
+    }
+   ]
+  },
+  {
+   "number": "9",
+   "title": "Elasticity: Hooke’s Law and Young’s Modulus",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "interpret force-extension curves;"
+      },
+      {
+       "label": "ii.",
+       "text": "interpret Hooke’s law and Young’s modulus of a material;"
+      },
+      {
+       "label": "iii",
+       "text": "use spring balance to measure force;"
+      },
+      {
+       "label": "iv.",
+       "text": "determine the work done in spring and elastic strings."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "elastic limit, yield point, breaking point, Hooke’s law and Young’s modulus;"
+    },
+    {
+     "label": "(ii)",
+     "text": "the spring balance as a device for measuring force; (iii.) work done per unit volume in springs and elastic strings;"
+    }
+   ]
+  },
+  {
+   "number": "10",
+   "title": "Pressure",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "recognize the S.I units of pressure (Pa);"
+      },
+      {
+       "label": "ii.",
+       "text": "identify pressure measuring instruments;"
+      },
+      {
+       "label": "iii",
+       "text": "relate the variation of pressure to height;"
+      },
+      {
+       "label": "iv.",
+       "text": "use a barometer as an altimeter;"
+      },
+      {
+       "label": "v.",
+       "text": "determine the relationship between pressure depth and density;"
+      },
+      {
+       "label": "vi.",
+       "text": "apply the principle of transmission of pressure in liquids to solve problems;"
+      },
+      {
+       "label": "vii.",
+       "text": "determine and apply the principle of pressure in liquid."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Atmospheric Pressure"
+    },
+    {
+     "label": "(i)",
+     "text": "definition of atmospheric pressure;"
+    },
+    {
+     "label": "(ii)",
+     "text": "units of pressure (S.I) units (Pa);"
+    },
+    {
+     "label": "(iii)",
+     "text": "measurement of pressure;"
+    },
+    {
+     "label": "(iv)",
+     "text": "simple mercury barometer; aneroid barometer and manometer;"
+    },
+    {
+     "label": "(v)",
+     "text": "variation of pressure with height;"
+    },
+    {
+     "label": "(vi)",
+     "text": "the use of barometer as an altimeter."
+    },
+    {
+     "label": "(b)",
+     "text": "Pressure in liquids"
+    },
+    {
+     "label": "(i)",
+     "text": "the relationship between pressure, depth and density (P = gh)"
+    },
+    {
+     "label": "(ii)",
+     "text": "transmission of pressure in liquids (Pascal’s Principle)"
+    },
+    {
+     "label": "(iii)",
+     "text": "application"
+    }
+   ]
+  },
+  {
+   "number": "11",
+   "title": "Liquids At Rest",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "distinguish between density and relative density of substances;"
+      },
+      {
+       "label": "ii.",
+       "text": "determine the upthrust on a body immersed in a liquid;"
+      },
+      {
+       "label": "iii.",
+       "text": "apply Archimedes’ principle and law of floatation to solve problems."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "determination of density of solids and liquids"
+    },
+    {
+     "label": "(ii)",
+     "text": "definition of relative density"
+    },
+    {
+     "label": "(iii)",
+     "text": "upthrust on a body immersed in a liquid"
+    },
+    {
+     "label": "(iv)",
+     "text": "Archimedes’ principle and law of floatation and applications, e.g. ships and hydrometers."
+    }
+   ]
+  },
+  {
+   "number": "12",
+   "title": "Temperature and Its Measurement",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify thermometric properties of materials that are used for different thermometers;"
+      },
+      {
+       "label": "ii.",
+       "text": "calibrate thermometers;"
+      },
+      {
+       "label": "iii.",
+       "text": "differentiate between temperature scales e.g. Celsius, Faranheight and Kelvin;"
+      },
+      {
+       "label": "iv.",
+       "text": "compare the types of thermometers;"
+      },
+      {
+       "label": "vi.",
+       "text": "convert from one scale of temperature to another."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "concept of temperature"
+    },
+    {
+     "label": "(ii)",
+     "text": "thermometric properties"
+    },
+    {
+     "label": "(iii)",
+     "text": "calibration of thermometers"
+    },
+    {
+     "label": "(iv)",
+     "text": "temperature scales –Celsius and Kelvin."
+    },
+    {
+     "label": "(v)",
+     "text": "types of thermometers"
+    },
+    {
+     "label": "(vi)",
+     "text": "conversion from one scale of temperature to another"
+    }
+   ]
+  },
+  {
+   "number": "13",
+   "title": "Thermal Expansion",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "determine linear and volume expansivities;"
+      },
+      {
+       "label": "ii.",
+       "text": "assess the effects and applications of thermal expansivities;"
+      },
+      {
+       "label": "iii.",
+       "text": "determine the relationship between different expansivities;"
+      },
+      {
+       "label": "iv.",
+       "text": "determine volume, apparent, and real expansivities of liquids;"
+      },
+      {
+       "label": "v.",
+       "text": "analyse the anomalous expansion of water."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Solids"
+    },
+    {
+     "label": "(i)",
+     "text": "definition and determination of linear, volume and area expansivities;"
+    },
+    {
+     "label": "(ii)",
+     "text": "effects and applications, e.g. expansion in building strips and railway lines;"
+    },
+    {
+     "label": "(iii)",
+     "text": "relationship between different expansivities."
+    },
+    {
+     "label": "(b)",
+     "text": "Liquids"
+    },
+    {
+     "label": "(i)",
+     "text": "volume expansivity;"
+    },
+    {
+     "label": "(ii)",
+     "text": "real and apparent expansivities;"
+    },
+    {
+     "label": "(iii)",
+     "text": "determination of volume expansivity;"
+    },
+    {
+     "label": "(iv)",
+     "text": "anomalous expansion of water."
+    }
+   ]
+  },
+  {
+   "number": "14",
+   "title": "Gas Laws",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "interpret the gas laws;"
+      },
+      {
+       "label": "ii.",
+       "text": "use expression of these laws to solve numerical problems;"
+      },
+      {
+       "label": "iii.",
+       "text": "interpret Van der waal equation for one mole of a real gas."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "Boyle’s law (isothermal process)"
+    },
+    {
+     "label": "(ii)",
+     "text": "Charle’s law (isobaric process)"
+    },
+    {
+     "label": "(iii)",
+     "text": "Pressure law (volumetric process)"
+    },
+    {
+     "label": "(iv)",
+     "text": "absolute zero of temperature"
+    },
+    {
+     "label": "(v)",
+     "text": "general gas equation: PV ( = constant ) T"
+    },
+    {
+     "label": "(vi)",
+     "text": "ideal gas equation Pv = nRT"
+    },
+    {
+     "label": "(iv)",
+     "text": "Van der waal gas"
+    }
+   ]
+  },
+  {
+   "number": "15",
+   "title": "Quantity of Heat",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "differentiate between heat capacity and specific heat capacity;"
+      },
+      {
+       "label": "ii.",
+       "text": "determine heat capacity and specific heat capacity using simple methods;"
+      },
+      {
+       "label": "iii.",
+       "text": "solve numerical problems."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "heat as a form of energy;"
+    },
+    {
+     "label": "(ii)",
+     "text": "definition of heat capacity and specific heat capacity of solids and liquids;"
+    },
+    {
+     "label": "(iii)",
+     "text": "determination of heat capacity and specific heat capacity of substances by simple methods e.g. method of mixtures and electrical method and Newton’s law of cooling"
+    }
+   ]
+  },
+  {
+   "number": "16",
+   "title": "Change of State",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "differentiate between latent heat and specific latent heats of fusion and vaporization;"
+      },
+      {
+       "label": "ii.",
+       "text": "differentiate between melting, evaporation and boiling;"
+      },
+      {
+       "label": "iii.",
+       "text": "examine the effects of pressure and of dissolved substance on boiling and melting points."
+      },
+      {
+       "label": "iv.",
+       "text": "solve numerical problems."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "latent heat;"
+    },
+    {
+     "label": "(ii)",
+     "text": "specific latent heats of fusion and vaporization;"
+    },
+    {
+     "label": "(iii)",
+     "text": "melting, evaporation and boiling;"
+    },
+    {
+     "label": "(iv)",
+     "text": "the influence of pressure and of dissolved substances on boiling and melting points;"
+    },
+    {
+     "label": "(v)",
+     "text": "application in appliances."
+    }
+   ]
+  },
+  {
+   "number": "17",
+   "title": "Vapours",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "distinguish between saturated and unsaturated vapours;"
+      },
+      {
+       "label": "ii.",
+       "text": "relate saturated vapour pressure to boiling point;"
+      },
+      {
+       "label": "iii.",
+       "text": "determine S.V.P by barometer tube method;"
+      },
+      {
+       "label": "iv.",
+       "text": "differentiate between dew point, humidity and relative humidity;"
+      },
+      {
+       "label": "vi.",
+       "text": "estimate the humidity of the atmosphere using wet and dry bulb hygrometers;"
+      },
+      {
+       "label": "vii.",
+       "text": "solve numerical problems."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "unsaturated and saturated vapours;"
+    },
+    {
+     "label": "(ii)",
+     "text": "relationship between saturated vapour pressure (S.V.P) and boiling;"
+    },
+    {
+     "label": "(iii)",
+     "text": "determination of S.V.P by barometer tube method;"
+    },
+    {
+     "label": "(iv)",
+     "text": "formation of dew, mist, fog, clouds and rain;"
+    },
+    {
+     "label": "(v)",
+     "text": "study of dew point, humidity and relative humidity;"
+    },
+    {
+     "label": "(vi)",
+     "text": "hygrometry; estimation of the humidity of the atmosphere using wet and dry bulb hygrometers."
+    }
+   ]
+  },
+  {
+   "number": "18",
+   "title": "Structure of Matter and Kinetic Theory",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "differentiate between atoms and molecules;"
+      },
+      {
+       "label": "ii.",
+       "text": "use molecular theory to explain Brownian motion, diffusion, surface, tension, capillarity, adhesion, cohesion and angle of contact;"
+      },
+      {
+       "label": "iii.",
+       "text": "examine the assumptions of kinetic theory;"
+      },
+      {
+       "label": "iv.",
+       "text": "interpret kinetic theory, the pressure exerted by gases, Boyle’s law, Charles’s law, melting, boiling, vaporization, change in temperature, evaporation, etc."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Molecular nature of matter"
+    },
+    {
+     "label": "(i)",
+     "text": "atoms and molecules;"
+    },
+    {
+     "label": "(ii)",
+     "text": "molecular theory: explanation of Brownian motion, diffusion, surface tension, capillarity, adhesion, cohesion and angles of contact law of definite proportion;"
+    },
+    {
+     "label": "(iii)",
+     "text": "examples and applications."
+    },
+    {
+     "label": "(b)",
+     "text": "Kinetic Theory"
+    },
+    {
+     "label": "(i)",
+     "text": "assumptions of the kinetic theory"
+    },
+    {
+     "label": "(ii)",
+     "text": "using the theory to explain the pressure exerted by gas, Boyle’s law, Charles’ law, melting, boiling, vapourization, change in temperature, evaporation, etc."
+    }
+   ]
+  },
+  {
+   "number": "19",
+   "title": "Heat Transfer",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "differentiate between conduction, convection and radiation as modes of heat transfer;"
+      },
+      {
+       "label": "ii.",
+       "text": "solve problems on temperature gradient, thermal conductivity and heat flux;"
+      },
+      {
+       "label": "iii.",
+       "text": "assess the effect of the nature of the surface on the energy radiated and absorbed by it;"
+      },
+      {
+       "label": "iv.",
+       "text": "compare the conductivities of common materials;"
+      },
+      {
+       "label": "v.",
+       "text": "relate the component part of the working of the thermos flask;"
+      },
+      {
+       "label": "vi.",
+       "text": "differentiate between land and sea breeze;"
+      },
+      {
+       "label": "vii.",
+       "text": "analyse the principles of operating internal combustion jet engines, rockets."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "conduction, convection and radiation as modes of heat transfer;"
+    },
+    {
+     "label": "(ii)",
+     "text": "temperature gradient, thermal conductivity and heat flux;"
+    },
+    {
+     "label": "(iii)",
+     "text": "effect of the nature of the surface on the energy radiated and absorbed by it;"
+    },
+    {
+     "label": "(iv)",
+     "text": "the conductivities of common materials;"
+    },
+    {
+     "label": "(v)",
+     "text": "the thermos flask and vacuum flask;"
+    },
+    {
+     "label": "(vi)",
+     "text": "land and sea breeze;"
+    },
+    {
+     "label": "(vii)",
+     "text": "combustion engine."
+    }
+   ]
+  },
+  {
+   "number": "20",
+   "title": "Waves",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "interpret wave motion;"
+      },
+      {
+       "label": "ii.",
+       "text": "identify vibrating systems as sources of waves;"
+      },
+      {
+       "label": "iii.",
+       "text": "use waves as a mode of energy transfer;"
+      },
+      {
+       "label": "iv",
+       "text": "distinguish between particle motion and wave motion;"
+      },
+      {
+       "label": "v.",
+       "text": "relate frequency and wave length to wave velocity;"
+      },
+      {
+       "label": "vi.",
+       "text": "determine phase difference, wave number and wave vector;"
+      },
+      {
+       "label": "vii.",
+       "text": "use the progressive wave equation to compute basic wave parameters;"
+      },
+      {
+       "label": "viii.",
+       "text": "differentiate between mechanical and electromagnetic waves;"
+      },
+      {
+       "label": "ix.",
+       "text": "differentiate between longitudinal and transverse waves;"
+      },
+      {
+       "label": "x.",
+       "text": "distinguish between stationary and progressive waves;"
+      },
+      {
+       "label": "xi.",
+       "text": "indicate the example of waves generated from springs, ropes, stretched strings and the ripple tank;"
+      },
+      {
+       "label": "xii.",
+       "text": "differentiate between reflection, refraction, diffraction and plane polarization of waves;"
+      },
+      {
+       "label": "xiii.",
+       "text": "analyse the principle of superposition of waves;"
+      },
+      {
+       "label": "xiv.",
+       "text": "solve numerical problems on waves explain the phenomenon of beat, beat frequency and uses;"
+      },
+      {
+       "label": "xv.",
+       "text": "explain Doppler effect of sound and application"
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Production and Propagation"
+    },
+    {
+     "label": "(i)",
+     "text": "wave motion;"
+    },
+    {
+     "label": "(ii)",
+     "text": "vibrating systems as source of waves;"
+    },
+    {
+     "label": "(iii)",
+     "text": "waves as mode of energy transfer;"
+    },
+    {
+     "label": "(iv)",
+     "text": "distinction between particle motion and wave motion;"
+    },
+    {
+     "label": "(v)",
+     "text": "relationship between frequency, wavelength and wave velocity (V=f λ);"
+    },
+    {
+     "label": "(vi)",
+     "text": "phase difference, wave number and wave vector;"
+    },
+    {
+     "label": "(vii)",
+     "text": "progressive wave equation e.g. Y = A sin 2(vt  ) "
+    },
+    {
+     "label": "(b)",
+     "text": "Classification"
+    },
+    {
+     "label": "(i)",
+     "text": "types of waves; mechanical and electromagnetic waves;"
+    },
+    {
+     "label": "(ii)",
+     "text": "longitudinal and transverse waves;"
+    },
+    {
+     "label": "(iii)",
+     "text": "stationary and progressive waves;"
+    },
+    {
+     "label": "(iv)",
+     "text": "examples of waves from springs, ropes, stretched strings and the ripple tank."
+    },
+    {
+     "label": "(c)",
+     "text": "Characteristics/Properties"
+    },
+    {
+     "label": "(i)",
+     "text": "reflection, refraction, diffraction and plane polarization;"
+    },
+    {
+     "label": "(ii)",
+     "text": "superposition of waves e.g. interference"
+    },
+    {
+     "label": "(iii)",
+     "text": "Beats;"
+    },
+    {
+     "label": "(iv)",
+     "text": "Doppler effects (qualitative treatment only)."
+    }
+   ]
+  },
+  {
+   "number": "21",
+   "title": "Propagation of Sound Waves",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "determine the need for a material medium in the propagation of sound waves;"
+      },
+      {
+       "label": "ii.",
+       "text": "compare the speed of sound in solids, liquids and air;"
+      },
+      {
+       "label": "iii.",
+       "text": "relate the effects of temperature and pressure to the speed of sound in air;"
+      },
+      {
+       "label": "iv.",
+       "text": "solve problem on echoes, reverberation and speed;"
+      },
+      {
+       "label": "v.",
+       "text": "compare the disadvantages and advantages of echoes."
+      },
+      {
+       "label": "vi.",
+       "text": "solve problems on echo, reverberation and speed of sound."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "the necessity for a material medium;"
+    },
+    {
+     "label": "(ii)",
+     "text": "speed of sound in solids, liquids and air;"
+    },
+    {
+     "label": "(iii)",
+     "text": "reflection of sound; echoes, reverberation and their applications;"
+    },
+    {
+     "label": "(v)",
+     "text": "advantages and disadvantages of echoes and reverberations."
+    }
+   ]
+  },
+  {
+   "number": "22",
+   "title": "Characteristics of Sound Waves",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "differentiate between noise and musical notes;"
+      },
+      {
+       "label": "ii.",
+       "text": "analyse quality, pitch, intensity and loudness of sound notes;"
+      },
+      {
+       "label": "iii.",
+       "text": "evaluate the application of (ii) above in the construction of musical instruments;"
+      },
+      {
+       "label": "iv.",
+       "text": "identify overtones by vibrating stings and air columns;"
+      },
+      {
+       "label": "iv.",
+       "text": "itemize acoustical examples of resonance;"
+      },
+      {
+       "label": "vi.",
+       "text": "determine the frequencies of notes emitted by air columns in open and closed pipes in relation to their lengths."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "noise and musical notes;"
+    },
+    {
+     "label": "(ii)",
+     "text": "quality, pitch, intensity and loudness and their application to musical instruments;"
+    },
+    {
+     "label": "(iii)",
+     "text": "simple treatment of harmonics and overtones produced by vibrating strings and their columns 1 T Fo= (= m / ) 2L "
+    },
+    {
+     "label": "(iv)",
+     "text": "acoustic examples of resonance;"
+    },
+    {
+     "label": "(v)",
+     "text": "frequency of a note emitted by air columns in closed and open pipes in relation to their lengths."
+    }
+   ]
+  },
+  {
+   "number": "23",
+   "title": "Light Energy",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "compare the natural and artificial sources of light;"
+      },
+      {
+       "label": "ii.",
+       "text": "differentiate between luminous and non luminous objects;"
+      },
+      {
+       "label": "iii.",
+       "text": "relate the speed, frequency and wavelength of light;"
+      },
+      {
+       "label": "iv.",
+       "text": "interpret the formation of shadows and eclipses;"
+      },
+      {
+       "label": "v.",
+       "text": "solve problems using the principle of operation of a pin-hole camera."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Sources of Light"
+    },
+    {
+     "label": "(i)",
+     "text": "natural and artificial sources of light;"
+    },
+    {
+     "label": "(ii)",
+     "text": "luminous and non-luminous objects."
+    },
+    {
+     "label": "(b)",
+     "text": "Propagation of light"
+    },
+    {
+     "label": "(i)",
+     "text": "speed, frequency and wavelength of light;"
+    },
+    {
+     "label": "(ii)",
+     "text": "formation of shadows and eclipse;"
+    },
+    {
+     "label": "(iii)",
+     "text": "the pin-hole camera."
+    }
+   ]
+  },
+  {
+   "number": "24",
+   "title": "Reflection of Light at Plane and Curved Surfaces",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "interpret the laws of reflection;"
+      },
+      {
+       "label": "ii.",
+       "text": "illustrate the formation of images by plane, concave and convex mirrors;"
+      },
+      {
+       "label": "iii.",
+       "text": "apply the mirror formula to solve optical problems;"
+      },
+      {
+       "label": "iv.",
+       "text": "determine the linear magnification;"
+      },
+      {
+       "label": "v.",
+       "text": "apply the laws of reflection of light to the working of periscope, kaleidoscope and the sextant."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "laws of reflection;"
+    },
+    {
+     "label": "(ii)",
+     "text": "application of reflection of light;"
+    },
+    {
+     "label": "(iii)",
+     "text": "formation of images by plane, concave and convex mirrors and ray diagrams;"
+    },
+    {
+     "label": "(iv)",
+     "text": "use of the mirror formula: 1 1 1 = + f u v"
+    },
+    {
+     "label": "(v)",
+     "text": "linear and angular magnification."
+    }
+   ]
+  },
+  {
+   "number": "25",
+   "title": "Refraction of Light Through at Plane and Curved Surfaces",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "interpret the laws of reflection;"
+      },
+      {
+       "label": "ii.",
+       "text": "determine the refractive index of glass and liquid using Snell’s law;"
+      },
+      {
+       "label": "iii.",
+       "text": "determine the refractive index using the principle of real and apparent depth;"
+      },
+      {
+       "label": "iv.",
+       "text": "determine the conditions necessary for total internal reflection;"
+      },
+      {
+       "label": "v.",
+       "text": "examine the use of periscope, prism, binoculars, optical fibre;"
+      },
+      {
+       "label": "vi.",
+       "text": "apply the principles of total internal reflection to the formation of mirage;"
+      },
+      {
+       "label": "vii.",
+       "text": "use of lens formula and ray diagrams to solve optical numerical problems;"
+      },
+      {
+       "label": "viii.",
+       "text": "determine the magnification of an image;"
+      },
+      {
+       "label": "ix.",
+       "text": "calculate the refractive index of a glass prism using minimum deviation formula."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "explanation of refraction in terms of velocity of light in the media;"
+    },
+    {
+     "label": "(ii)",
+     "text": "laws of refraction;"
+    },
+    {
+     "label": "(iii)",
+     "text": "definition of refractive index of a medium;"
+    },
+    {
+     "label": "(iv)",
+     "text": "determination of refractive index of glass and liquid using Snell’s law;"
+    },
+    {
+     "label": "(v)",
+     "text": "real and apparent depth and lateral displacement;"
+    },
+    {
+     "label": "(vi)",
+     "text": "critical angle and total internal reflection."
+    },
+    {
+     "label": "(b)",
+     "text": "Glass Prism"
+    },
+    {
+     "label": "(i)",
+     "text": "use of the minimum deviation formula:  A + D sin  2  U =  A sin  2 "
+    },
+    {
+     "label": "(ii)",
+     "text": "type of lenses: triangular, rectangularetc"
+    },
+    {
+     "label": "(iii)",
+     "text": "use of lens formula: 1 1 1 = + and Newton’s formular (F2 = ab) f u v"
+    },
+    {
+     "label": "(iv)",
+     "text": "magnification."
+    }
+   ]
+  },
+  {
+   "number": "26",
+   "title": "Optical Instruments",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "apply the principles of operation of optical instruments to solve problems;"
+      },
+      {
+       "label": "ii.",
+       "text": "distinguish between the human eye and the cameras;"
+      },
+      {
+       "label": "iii.",
+       "text": "calculate the power of a lens;"
+      },
+      {
+       "label": "iv.",
+       "text": "evaluate the angular magnification of optical instruments;"
+      },
+      {
+       "label": "v.",
+       "text": "determine the near and far points;"
+      },
+      {
+       "label": "vi.",
+       "text": "detect sight defects and their corrections."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "general principles of microscopes, telescopes, projectors, cameras and the human eye (physiological details of the eye are not required);"
+    },
+    {
+     "label": "(ii)",
+     "text": "power of a lens;"
+    },
+    {
+     "label": "(iii)",
+     "text": "angular magnification;"
+    },
+    {
+     "label": "(iv)",
+     "text": "near and far points;"
+    },
+    {
+     "label": "(v)",
+     "text": "sight defects and their corrections."
+    }
+   ]
+  },
+  {
+   "number": "27",
+   "title": "(a) Dispersion of light and colours",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify primary colours and obtain secondary colours by mixing;"
+      },
+      {
+       "label": "ii.",
+       "text": "understand the formation of rainbow;"
+      },
+      {
+       "label": "iii.",
+       "text": "deduce why objects have colours;"
+      },
+      {
+       "label": "iv.",
+       "text": "relate the expression for gravitational force between two bodies;"
+      },
+      {
+       "label": "v.",
+       "text": "apply Newton’s law of universal gravitation;"
+      },
+      {
+       "label": "vi.",
+       "text": "analyse colours using colour filters;"
+      },
+      {
+       "label": "vii.",
+       "text": "analyse the electromagnetic spectrum in relation to their wavelengths, sources, detection and uses."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "dispersion of white light by a triangular Prism;"
+    },
+    {
+     "label": "(ii)",
+     "text": "production of pure spectrum;"
+    },
+    {
+     "label": "(iii)",
+     "text": "colour mixing by addition and subtraction;"
+    },
+    {
+     "label": "(iv)",
+     "text": "colour of objects and colour filters;"
+    },
+    {
+     "label": "(v)",
+     "text": "rainbow and formation."
+    },
+    {
+     "label": "(b)",
+     "text": "Electromagnetic spectrum"
+    },
+    {
+     "label": "(i)",
+     "text": "description of sources and uses of various types of radiation."
+    }
+   ]
+  },
+  {
+   "number": "28",
+   "title": "Electrostatics",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify charges;"
+      },
+      {
+       "label": "ii.",
+       "text": "examine uses of an electroscope;"
+      },
+      {
+       "label": "iii.",
+       "text": "apply Coulomb’s square law of electrostatics to solve problems;"
+      },
+      {
+       "label": "iv.",
+       "text": "deduce expressions for electric field intensity and potential difference;"
+      },
+      {
+       "label": "v.",
+       "text": "identify electric field flux patterns of isolated and interacting charges;"
+      },
+      {
+       "label": "vi.",
+       "text": "analyse the distribution of charges on a conductor and how it is used in lightening conductors."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "existence of positive and negative charges in matter;"
+    },
+    {
+     "label": "(ii)",
+     "text": "charging a body by friction, contact and induction;"
+    },
+    {
+     "label": "(iii)",
+     "text": "electroscope;"
+    },
+    {
+     "label": "(iv)",
+     "text": "Coulomb’s inverse square law, electric field and potential;"
+    },
+    {
+     "label": "(v)",
+     "text": "electric field intensity potential and potential difference;"
+    },
+    {
+     "label": "(vi)",
+     "text": "electric discharge and lightning."
+    }
+   ]
+  },
+  {
+   "number": "29",
+   "title": "Capacitors",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "determine uses of capacitors;"
+      },
+      {
+       "label": "ii.",
+       "text": "analyse parallel plate capacitors;"
+      },
+      {
+       "label": "iii.",
+       "text": "determine the capacitance of a capacitor;"
+      },
+      {
+       "label": "iv.",
+       "text": "analyse the factors that affect the capacitance of a capacitor;"
+      },
+      {
+       "label": "v.",
+       "text": "solve problems involving the arrangement of a capacitor;"
+      },
+      {
+       "label": "vi.",
+       "text": "determine the energy stored in capacitors."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "types and functions of capacitors;"
+    },
+    {
+     "label": "(ii)",
+     "text": "parallel plate capacitors;"
+    },
+    {
+     "label": "(iii)",
+     "text": "capacitance of a capacitor;"
+    },
+    {
+     "label": "(iv)",
+     "text": "the relationship between capacitance, area separation of plates and medium between the plates EA C = d"
+    },
+    {
+     "label": "(v)",
+     "text": "capacitors in series and parallel;"
+    },
+    {
+     "label": "(vi)",
+     "text": "energy stored in a capacitor."
+    }
+   ]
+  },
+  {
+   "number": "30",
+   "title": "Electric Cells",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify the defects of the simple voltaic cell and their correction;"
+      },
+      {
+       "label": "ii.",
+       "text": "compare different types of cells including solar cell;"
+      },
+      {
+       "label": "iii.",
+       "text": "compare the advantages of lead-acid and Nikel iron accumulator;"
+      },
+      {
+       "label": "iv.",
+       "text": "solve problems involving series and parallel combination of cells."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "simple voltaic cell and its defects;"
+    },
+    {
+     "label": "(ii)",
+     "text": "Daniel cell, Leclanche cell (wet and dry);"
+    },
+    {
+     "label": "(iii)",
+     "text": "lead –acid accumulator and Nickel-Iron (Nife) Lithium lon and Mercury cadmium;"
+    },
+    {
+     "label": "(iv)",
+     "text": "maintenance of cells and batteries (detail treatment of the chemistry of a cell is not required);"
+    },
+    {
+     "label": "(vi)",
+     "text": "arrangement of cells;"
+    },
+    {
+     "label": "(vii)",
+     "text": "efficiency of a cell."
+    }
+   ]
+  },
+  {
+   "number": "31",
+   "title": "Current Electricity",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "differentiate between emf, p.d., current and internal resistant of a cell;"
+      },
+      {
+       "label": "ii.",
+       "text": "apply Ohm’s law to solve problems;"
+      },
+      {
+       "label": "iii.",
+       "text": "use metre bridge to calculate resistance;"
+      },
+      {
+       "label": "iv.",
+       "text": "compute effective total resistance of both parallel and series arrangement of resistors;"
+      },
+      {
+       "label": "v.",
+       "text": "determine the resistivity and the conductivity of a conductor;"
+      },
+      {
+       "label": "vi.",
+       "text": "measure emf. current and internal resistance of a cell using the potentiometer;"
+      },
+      {
+       "label": "vii.",
+       "text": "identify the advantages of the potentiometer;"
+      },
+      {
+       "label": "viii.",
+       "text": "apply Kirchoff’s law in electrical networks."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "electromagnetic force (emf), potential difference (p.d.), current, internal resistance of a cell and lost Volt;"
+    },
+    {
+     "label": "(ii)",
+     "text": "Ohm’s law, resistivity and conductivity;"
+    },
+    {
+     "label": "(iii)",
+     "text": "measurement of resistance;"
+    },
+    {
+     "label": "(iv)",
+     "text": "meter bridge;"
+    },
+    {
+     "label": "(v)",
+     "text": "resistance in series and in parallel and their combination;"
+    },
+    {
+     "label": "(vi)",
+     "text": "the potentiometer method of measuring emf, current and internal resistance of a cell."
+    },
+    {
+     "label": "(i)",
+     "text": "electrical networks."
+    }
+   ]
+  },
+  {
+   "number": "32",
+   "title": "Electrical Energy and Power",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "apply the expressions of electrical energy and power to solve problems;"
+      },
+      {
+       "label": "ii.",
+       "text": "analyse how power is transmitted from the power station to the consumer;"
+      },
+      {
+       "label": "iii.",
+       "text": "identify the heating effects of current and its uses;"
+      },
+      {
+       "label": "iv.",
+       "text": "identify the advantages of parallel arrangement over series;"
+      },
+      {
+       "label": "v.",
+       "text": "determine the fuse rating."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "concepts of electrical energy and power;"
+    },
+    {
+     "label": "(ii)",
+     "text": "commercial unit of electric energy and power;"
+    },
+    {
+     "label": "(iii)",
+     "text": "electric power transmission"
+    },
+    {
+     "label": "(v)",
+     "text": "heating effects of electric current;"
+    },
+    {
+     "label": "(vi)",
+     "text": "electrical wiring of houses;"
+    },
+    {
+     "label": "(vii)",
+     "text": "use of fuses."
+    }
+   ]
+  },
+  {
+   "number": "33",
+   "title": "Magnets and Magnetic Fields",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "give examples of natural and artificial magnets;"
+      },
+      {
+       "label": "ii.",
+       "text": "differentiate between the magnetic properties of soft iron and steel;"
+      },
+      {
+       "label": "iii.",
+       "text": "identify the various methods of making magnets and demagnetizing magnets;"
+      },
+      {
+       "label": "iv.",
+       "text": "describe how to keep a magnet from losing its magnetism;"
+      },
+      {
+       "label": "v.",
+       "text": "determine the flux pattern exhibited when two magnets are placed together pole to pole;"
+      },
+      {
+       "label": "vi.",
+       "text": "determine the flux of a current carrying conductor, circular wire and solenoid including the polarity of the solenoid;"
+      },
+      {
+       "label": "vii.",
+       "text": "determine the flux pattern of a magnet placed in the earth’s magnetic fields;"
+      },
+      {
+       "label": "viii.",
+       "text": "identify the magnetic elements of the earth’s flux;"
+      },
+      {
+       "label": "ix.",
+       "text": "determine the variation of earth’s magnetic field on the earth’s surface;"
+      },
+      {
+       "label": "x.",
+       "text": "examine the applications of the earth’s magnetic field."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "natural and artificial magnets;"
+    },
+    {
+     "label": "(ii)",
+     "text": "magnetic properties of soft iron and steel;"
+    },
+    {
+     "label": "(iii)",
+     "text": "methods of making magnets and demagnetization;"
+    },
+    {
+     "label": "(iv)",
+     "text": "concept of magnetic field;"
+    },
+    {
+     "label": "(v)",
+     "text": "magnetic field of a permanent magnet;"
+    },
+    {
+     "label": "(vi)",
+     "text": "magnetic field round a straight current carrying conductor, circular wire and solenoid;"
+    },
+    {
+     "label": "(vii)",
+     "text": "properties of the earth’s magnetic field; north and south poles, magnetic meridian and angle of dip and declination;"
+    },
+    {
+     "label": "(viii)",
+     "text": "flux and flux density;"
+    },
+    {
+     "label": "(ix)",
+     "text": "variation of magnetic field intensity over the earth’s surface"
+    },
+    {
+     "label": "(x)",
+     "text": "applications: earth’s magnetic field in navigation and mineral exploration."
+    }
+   ]
+  },
+  {
+   "number": "34",
+   "title": "Force on a Current-Carrying Conductor in a Magnetic Field",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "determine the direction of force on a current carrying conductor using Fleming’s left-hand rule;"
+      },
+      {
+       "label": "ii.",
+       "text": "interpret the attractive and repulsive forces between two parallel current-carrying conductors using diagrams;"
+      },
+      {
+       "label": "iii.",
+       "text": "determine the relationship between the force, magnetic field strength, velocity and the angle through which the charge enters the field;"
+      },
+      {
+       "label": "iv.",
+       "text": "interpret the working of the d. c. motor;"
+      },
+      {
+       "label": "v.",
+       "text": "analyse the principle of electromagnets and give examples of its application;"
+      },
+      {
+       "label": "vi.",
+       "text": "compare moving iron and moving coil instruments;"
+      },
+      {
+       "label": "vii.",
+       "text": "convert a galvanometer into an ammeter or a voltmeter;"
+      },
+      {
+       "label": "viii.",
+       "text": "identify the factors affecting the sensitivity of a galvanometer."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "quantitative treatment of force between two parallel current-carrying conductors;"
+    },
+    {
+     "label": "(ii)",
+     "text": "force on a charge moving in a magnetic field;"
+    },
+    {
+     "label": "(iii)",
+     "text": "the d. c. motor;"
+    },
+    {
+     "label": "(iv)",
+     "text": "electromagnets;"
+    },
+    {
+     "label": "(v)",
+     "text": "carbon microphone;"
+    },
+    {
+     "label": "(vi)",
+     "text": "moving coil and moving iron instruments;"
+    },
+    {
+     "label": "(viii)",
+     "text": "conversion of galvanometers to ammeters and voltmeter using shunts and multipliers;"
+    },
+    {
+     "label": "(ix)",
+     "text": "sensitivity of a galvanometer."
+    }
+   ]
+  },
+  {
+   "number": "35",
+   "title": "(a) Electromagnetic Induction",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "interpret the laws of electromagnetic induction;"
+      },
+      {
+       "label": "ii.",
+       "text": "identify factors affecting induced emf;"
+      },
+      {
+       "label": "iii.",
+       "text": "recognize how Lenz’s law illustrates the principle of conservation of energy;"
+      },
+      {
+       "label": "iv.",
+       "text": "interpret the diagrammatic set up of A. C. generators;"
+      },
+      {
+       "label": "v.",
+       "text": "identify the types of transformer;"
+      },
+      {
+       "label": "vi.",
+       "text": "examine principles of operation of transformers;"
+      },
+      {
+       "label": "vii.",
+       "text": "assess the functions of an induction coil;"
+      },
+      {
+       "label": "viii.",
+       "text": "draw some conclusions from the principles of operation of an induction coil;"
+      },
+      {
+       "label": "ix.",
+       "text": "interpret the inductance of an inductor;"
+      },
+      {
+       "label": "x.",
+       "text": "recognize units of inductance;"
+      },
+      {
+       "label": "xi.",
+       "text": "calculate the effective total inductance in series and parallel arrangement;"
+      },
+      {
+       "label": "xii.",
+       "text": "deduce the expression for the energy stored in an inductor;"
+      },
+      {
+       "label": "xiii.",
+       "text": "examine the applications of inductors;"
+      },
+      {
+       "label": "xiv.",
+       "text": "describe the method by which eddy current losses can be reduced;"
+      },
+      {
+       "label": "xv.",
+       "text": "determine ways by which eddy currents can be used."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "Faraday’s laws of electromagnetic induction;"
+    },
+    {
+     "label": "(ii)",
+     "text": "factors affecting induced emf;"
+    },
+    {
+     "label": "(iii)",
+     "text": "Lenz’s law as an illustration of the principle of conservation of energy;"
+    },
+    {
+     "label": "(iv)",
+     "text": "a.c. and d.c generators;"
+    },
+    {
+     "label": "(v)",
+     "text": "transformers;"
+    },
+    {
+     "label": "(vi)",
+     "text": "the induction coil."
+    },
+    {
+     "label": "(b)",
+     "text": "Inductance"
+    },
+    {
+     "label": "(i)",
+     "text": "explanation of inductance;"
+    },
+    {
+     "label": "(ii)",
+     "text": "unit of inductance;"
+    },
+    {
+     "label": "(iii)",
+     "text": "energy stored in an inductor: E=1 I2L 2"
+    },
+    {
+     "label": "(iv)",
+     "text": "application/uses of inductors."
+    },
+    {
+     "label": "(c)",
+     "text": "Eddy Current"
+    },
+    {
+     "label": "(i)",
+     "text": "reduction of eddy current"
+    },
+    {
+     "label": "(ii)",
+     "text": "applications of eddy current"
+    }
+   ]
+  },
+  {
+   "number": "36",
+   "title": "Simple A. C. Circuits",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify a.c. current and d.c. voltage;"
+      },
+      {
+       "label": "ii.",
+       "text": "differentiate between the peak and r.m.s. values of a.c.;"
+      },
+      {
+       "label": "iii.",
+       "text": "determine the phase difference between current and voltage;"
+      },
+      {
+       "label": "iv.",
+       "text": "interpret R-L-C circuits;"
+      },
+      {
+       "label": "v.",
+       "text": "analyse vector diagrams;"
+      },
+      {
+       "label": "vi.",
+       "text": "calculate the effective voltage, reactance and impedance;"
+      },
+      {
+       "label": "vii.",
+       "text": "recognize the condition by which the circuit is at resonance;"
+      },
+      {
+       "label": "viii.",
+       "text": "determine the resonant frequency of R-L-C arrangement;"
+      },
+      {
+       "label": "ix.",
+       "text": "determine the instantaneous power, average power and the power factor in a. c. circuits."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "explanation of a.c. current and voltage;"
+    },
+    {
+     "label": "(ii)",
+     "text": "peak and r.m.s. values;"
+    },
+    {
+     "label": "(iii)",
+     "text": "a.c. source connected to a resistor;"
+    },
+    {
+     "label": "(iv)",
+     "text": "a.c source connected to a capacitor- (capacitive reactance);"
+    },
+    {
+     "label": "(v)",
+     "text": "a.c source connected to an inductor (inductive reactance);"
+    },
+    {
+     "label": "(vi)",
+     "text": "R-L-C circuits;"
+    },
+    {
+     "label": "(vii)",
+     "text": "vector diagram, phase angle and power factor;"
+    },
+    {
+     "label": "(viii)",
+     "text": "resistance and impedance;"
+    },
+    {
+     "label": "(ix)",
+     "text": "effective voltage in an R-L-C circuits;"
+    },
+    {
+     "label": "(x)",
+     "text": "resonance and resonance frequency: 1 F0 = 2 LC"
+    }
+   ]
+  },
+  {
+   "number": "37",
+   "title": "Conduction of Electricity Through",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "distinguish between electrolytes and non-electrolytes;"
+      },
+      {
+       "label": "ii.",
+       "text": "analyse the processes of electrolysis;"
+      },
+      {
+       "label": "iii.",
+       "text": "apply Faraday’s laws of electrolysis to solve problems;"
+      },
+      {
+       "label": "iv.",
+       "text": "analyse discharge through gases;"
+      },
+      {
+       "label": "v.",
+       "text": "determine some applications/uses of conduction of electricity through gases."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "liquids"
+    },
+    {
+     "label": "(i)",
+     "text": "electrolytes and non-electrolyte;"
+    },
+    {
+     "label": "(ii)",
+     "text": "concept of electrolysis;"
+    },
+    {
+     "label": "(iii)",
+     "text": "Faraday’s laws of electrolysis;"
+    },
+    {
+     "label": "(iv)",
+     "text": "application of electrolysis, e.g. electroplating, calibration of ammeter etc."
+    },
+    {
+     "label": "(b)",
+     "text": "gases"
+    },
+    {
+     "label": "(i)",
+     "text": "discharge through gases (qualitative treatment only);"
+    },
+    {
+     "label": "(ii)",
+     "text": "application of conduction of electricity through gases;"
+    }
+   ]
+  },
+  {
+   "number": "38",
+   "title": "Elementary Modern Physics-Bohr’s Theory",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify the models of the atom and write their limitations;"
+      },
+      {
+       "label": "ii.",
+       "text": "describe elementary structure of the atom;"
+      },
+      {
+       "label": "iii.",
+       "text": "differentiate between the energy levels and spectra of atoms;"
+      },
+      {
+       "label": "iv.",
+       "text": "compare thermionic emission and photoelectric emission;"
+      },
+      {
+       "label": "v.",
+       "text": "apply Einstein’s equation to solve problems of photoelectric effect;"
+      },
+      {
+       "label": "vi.",
+       "text": "calculate the stopping potential;"
+      },
+      {
+       "label": "vii.",
+       "text": "relate some application of thermionic emission and photoelectric effects;"
+      },
+      {
+       "label": "viii.",
+       "text": "interpret the process involved in the production of x-rays;"
+      },
+      {
+       "label": "ix.",
+       "text": "dentify some properties and applications of x-rays;"
+      },
+      {
+       "label": "x.",
+       "text": "analyse elementary radioactivity;"
+      },
+      {
+       "label": "xi.",
+       "text": "distinguish between stable and unstable nuclei;"
+      },
+      {
+       "label": "xii.",
+       "text": "identify isotopes of an element;"
+      },
+      {
+       "label": "xiii.",
+       "text": "compare the properties of alpha, beta and gamma rays;"
+      },
+      {
+       "label": "xiv.",
+       "text": "relate half-life and decay constant of a radioactive element;"
+      },
+      {
+       "label": "xv.",
+       "text": "determine the binding energy, mass defect and Einstein’s energy equation;"
+      },
+      {
+       "label": "xvi.",
+       "text": "analyse wave particle duality;"
+      },
+      {
+       "label": "xvii.",
+       "text": "solve some numerical problems based on the uncertainty principle and wave – particle duality."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "models of the atom and their limitations;"
+    },
+    {
+     "label": "(ii)",
+     "text": "elementary structure of the atom;"
+    },
+    {
+     "label": "(iii)",
+     "text": "energy levels and spectra;"
+    },
+    {
+     "label": "(iv)",
+     "text": "thermionic and photoelectric emissions;"
+    },
+    {
+     "label": "(v)",
+     "text": "Einstein’s equation and stopping potential"
+    },
+    {
+     "label": "(vi)",
+     "text": "applications of thermionic emissions and photoelectric effects;"
+    },
+    {
+     "label": "(vii)",
+     "text": "simple method of production of x-rays;"
+    },
+    {
+     "label": "(viii)",
+     "text": "properties and applications of alpha, beta and gamma rays;"
+    },
+    {
+     "label": "(ix)",
+     "text": "half-life and decay constant;"
+    },
+    {
+     "label": "(x)",
+     "text": "simple ideas of production of energy by fusion and fission;"
+    },
+    {
+     "label": "(xi)",
+     "text": "binding energy, mass defect and Einstein’s Energy equation [∆E = ∆Mc2]"
+    },
+    {
+     "label": "(xii)",
+     "text": "wave-particle (duality of matter);"
+    },
+    {
+     "label": "(xiii)",
+     "text": "electron diffraction;"
+    },
+    {
+     "label": "(xiv)",
+     "text": "the uncertainty principle."
+    }
+   ]
+  },
+  {
+   "number": "39",
+   "title": "Introductory Electronics",
+   "section": null,
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "differentiate between conductors, semi-conductors and insulators;"
+      },
+      {
+       "label": "ii.",
+       "text": "distinguish between intrinsic and extrinsic semiconductors (n-type and p-type semiconductors);"
+      },
+      {
+       "label": "iii.",
+       "text": "distinguish between electron and hole carriers;"
+      },
+      {
+       "label": "iv.",
+       "text": "analyse diodes and transistor"
+      },
+      {
+       "label": "v.",
+       "text": "relate diodes to rectification and transistor to amplification."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(i)",
+     "text": "distinction between metals, semiconductors and insulators (elementary knowledge of band gap is required);"
+    },
+    {
+     "label": "(ii)",
+     "text": "intrinsic and extrinsic semiconductors (n-type and p-type semiconductors);"
+    },
+    {
+     "label": "(iii)",
+     "text": "uses of semiconductors and diodes in rectification and transistors in amplification;"
+    },
+    {
+     "label": "(iv)",
+     "text": "elementary knowledge of diodes and transistors."
+    }
+   ]
+  }
+ ],
+ "examStructure": [],
+ "recommendedTexts": [
+  "RECOMMENDED TEXTS",
+  "Ike, E.E. (2014). Essential Principles of Physics, Jos ENIC Publishers.",
+  "Ike, E.E. (2014). Numerical Problems and Solutions in Physics, Jos: ENIC Publishers.",
+  "Nelkon, M. (1977). Fundamentals of Physics, Great Britain: Hart Davis Education.",
+  "Nelkon, M. and Parker … (1989). Advanced Level Physics, (Sixth Edition): Heinemann.",
+  "Okeke, P.N. and Anyakoha, M.W. (2000). Senior Secondary School Physics, Lagos: Pacific",
+  "Printers.",
+  "Olumuyiwa, Awe. and Ogunkoya, O. O. (1992). Comprehensive Certificate Physics, Ibadan:",
+  "University Press Plc."
+ ]
+}

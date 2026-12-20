@@ -1,0 +1,974 @@
+{
+ "subject": "mathematics",
+ "source": "MATHS_SYLLABUS_e38b5e51e2f2c5eb7b9e.pdf",
+ "note": "Verbatim extraction of the official JAMB syllabus PDF. Nothing added or reworded.",
+ "front": [],
+ "sections": [
+  {
+   "id": "I",
+   "raw": [
+    "SECTION I: NUMBER AND",
+    "NUMERATION"
+   ]
+  },
+  {
+   "id": "II",
+   "raw": [
+    "SECTION II: ALGEBRA"
+   ]
+  },
+  {
+   "id": "III",
+   "raw": [
+    "SECTION III: GEOMETRY AND",
+    "TRIGONOMETRY"
+   ]
+  },
+  {
+   "id": "IV",
+   "raw": [
+    "SECTION IV: CALCULUS"
+   ]
+  },
+  {
+   "id": "V",
+   "raw": [
+    "SECTION V: STATISTICS"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "number": "1",
+   "title": "Number bases/Modular Arithmetic:",
+   "section": "I",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "perform four basic operations (x,+,-,÷);"
+      },
+      {
+       "label": "ii.",
+       "text": "convert one base to another;"
+      },
+      {
+       "label": "iii.",
+       "text": "perform operations in modulo arithmetic."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "operations in different number bases from 2 to 10;"
+    },
+    {
+     "label": "(b)",
+     "text": "conversion from one base to another including fractional parts;"
+    },
+    {
+     "label": "(c)",
+     "text": "modular arithmetic."
+    }
+   ]
+  },
+  {
+   "number": "2",
+   "title": "Fractions, Decimals, Approximations and Percentages:",
+   "section": "I",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "perform basic operations (x,+,-,÷)on fractions and decimals;"
+      },
+      {
+       "label": "ii.",
+       "text": "express to specified number of significant figures and decimal places;"
+      },
+      {
+       "label": "iii.",
+       "text": "calculate simple interest, profit and loss per cent; ratio proportion, rate and percentage error;"
+      },
+      {
+       "label": "iv.",
+       "text": "solve problems involving share and VAT."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "fractions and decimals;"
+    },
+    {
+     "label": "(b)",
+     "text": "significant figures;"
+    },
+    {
+     "label": "(c)",
+     "text": "decimal places;"
+    },
+    {
+     "label": "(d)",
+     "text": "percentage errors;"
+    },
+    {
+     "label": "(e)",
+     "text": "simple interest;"
+    },
+    {
+     "label": "(f)",
+     "text": "profit and loss percent;"
+    },
+    {
+     "label": "(g)",
+     "text": "ratio, proportion and rate;"
+    },
+    {
+     "label": "(h)",
+     "text": "shares and valued added tax (VAT)."
+    }
+   ]
+  },
+  {
+   "number": "3",
+   "title": "Indices, Logarithms and Surds:",
+   "section": "I",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "apply the laws of indices in calculation;"
+      },
+      {
+       "label": "ii.",
+       "text": "establish the relationship between indices and logarithms in solving problems;"
+      },
+      {
+       "label": "iii.",
+       "text": "solve equations involving indices;"
+      },
+      {
+       "label": "iv.",
+       "text": "solve problems in different bases in logarithms;"
+      },
+      {
+       "label": "v.",
+       "text": "simplify and rationalize surds;"
+      },
+      {
+       "label": "vi.",
+       "text": "perform basic operations on surds."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "laws of indices;"
+    },
+    {
+     "label": "(b)",
+     "text": "equations involving indices;"
+    },
+    {
+     "label": "(c)",
+     "text": "standard form;"
+    },
+    {
+     "label": "(d)",
+     "text": "laws of logarithm;"
+    },
+    {
+     "label": "(e)",
+     "text": "logarithm of any positive number to a given base;"
+    },
+    {
+     "label": "(f)",
+     "text": "change of bases in logarithm and application;"
+    },
+    {
+     "label": "(g)",
+     "text": "relationship between indices and logarithm;"
+    },
+    {
+     "label": "(h)",
+     "text": "Surds."
+    }
+   ]
+  },
+  {
+   "number": "4",
+   "title": "Sets:",
+   "section": "I",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify types of sets, i.e. empty, universal, complements, subsets, finite, infinite and disjoint sets;"
+      },
+      {
+       "label": "ii.",
+       "text": "solve problems involving cardinality of sets;"
+      },
+      {
+       "label": "iii.",
+       "text": "solve set problems using symbols;"
+      },
+      {
+       "label": "iv.",
+       "text": "use Venn diagrams to solve problems involving not more than 3 sets."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "types of sets;"
+    },
+    {
+     "label": "(b)",
+     "text": "algebra of sets;"
+    },
+    {
+     "label": "(c)",
+     "text": "Venn diagrams and their applications."
+    }
+   ]
+  },
+  {
+   "number": "1",
+   "title": "Polynomials:",
+   "section": "II",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "find the subject of the formula of a given equation;"
+      },
+      {
+       "label": "ii.",
+       "text": "apply factor and remainder theorem to factorize a given expression;"
+      },
+      {
+       "label": "iii.",
+       "text": "multiply, divide polynomials of degree not more than 3 and determine values of defined and undefined expression;"
+      },
+      {
+       "label": "iv.",
+       "text": "factorize by regrouping difference of two squares, perfect squares and cubic expressions; etc."
+      },
+      {
+       "label": "v.",
+       "text": "solve simultaneous equations – one linear, one quadratic;"
+      },
+      {
+       "label": "vi.",
+       "text": "interpret graphs of polynomials including applications to maximum and minimum values."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "change of subject of formula;"
+    },
+    {
+     "label": "(b)",
+     "text": "addition, subtraction, multiplication and division of polynomials;"
+    },
+    {
+     "label": "(c)",
+     "text": "factorization of polynomials of degree not exceeding 3;"
+    },
+    {
+     "label": "(d)",
+     "text": "roots of polynomials not exceeding degree 3;"
+    },
+    {
+     "label": "(e)",
+     "text": "factor and remainder theorems;"
+    },
+    {
+     "label": "(f)",
+     "text": "simultaneous equations including one linear one quadratic;"
+    },
+    {
+     "label": "(g)",
+     "text": "graphs of polynomials of degree not greater than 3."
+    }
+   ]
+  },
+  {
+   "number": "2",
+   "title": "Variation:",
+   "section": "II",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "solve problems involving direct, inverse, joint and partial variations;"
+      },
+      {
+       "label": "ii.",
+       "text": "solve problems on percentage increase and decrease in variation."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "direct;"
+    },
+    {
+     "label": "(b)",
+     "text": "inverse;"
+    },
+    {
+     "label": "(c)",
+     "text": "joint;"
+    },
+    {
+     "label": "(d)",
+     "text": "partial;"
+    },
+    {
+     "label": "(e)",
+     "text": "percentage increase and decrease."
+    }
+   ]
+  },
+  {
+   "number": "3",
+   "title": "Inequalities:",
+   "section": "II",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "solve problems on linear and quadratic inequalities;"
+      },
+      {
+       "label": "ii.",
+       "text": "interpret graphs of inequalities."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "analytical and graphical solutions of linear inequalities;"
+    },
+    {
+     "label": "(b)",
+     "text": "quadratic inequalities with integral roots only."
+    }
+   ]
+  },
+  {
+   "number": "4",
+   "title": "Progression:",
+   "section": "II",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "determine the nth term of a progression;"
+      },
+      {
+       "label": "ii.",
+       "text": "compute the sum of A. P. and G.P;"
+      },
+      {
+       "label": "iii.",
+       "text": "sum to infinity of a given G.P."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "nth term of a progression;"
+    },
+    {
+     "label": "(b)",
+     "text": "sum of A. P. and G. P."
+    }
+   ]
+  },
+  {
+   "number": "5",
+   "title": "Binary Operations:",
+   "section": "II",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "solve problems involving closure, commutativity, associativity and distributivity;"
+      },
+      {
+       "label": "ii.",
+       "text": "solve problems involving identity and inverse elements."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "properties of closure, commutativity, associativity and distributivity;"
+    },
+    {
+     "label": "(b)",
+     "text": "identity and inverse elements (simple cases only)."
+    }
+   ]
+  },
+  {
+   "number": "6",
+   "title": "Matrices and Determinants:",
+   "section": "II",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "perform basic operations(x,+,-,÷) on matrices;"
+      },
+      {
+       "label": "ii.",
+       "text": "calculate determinants;"
+      },
+      {
+       "label": "iii.",
+       "text": "compute inverses of 2 x 2 matrices."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "algebra of matrices not exceeding 3 x 3;"
+    },
+    {
+     "label": "(b)",
+     "text": "determinants of matrices not exceeding 3 x 3;"
+    },
+    {
+     "label": "(c)",
+     "text": "inverses of 2 x 2 matrices; [excluding quadratic and higher degree equations]."
+    }
+   ]
+  },
+  {
+   "number": "1",
+   "title": "Euclidean Geometry:",
+   "section": "III",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify various types of lines and angles;"
+      },
+      {
+       "label": "ii.",
+       "text": "solve problems involving polygons;"
+      },
+      {
+       "label": "iii.",
+       "text": "calculate angles using circle theorems;"
+      },
+      {
+       "label": "iv.",
+       "text": "identify construction procedures of special angles, e.g. 30º, 45º, 60º, 75º, 90º etc."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Properties of angles and lines"
+    },
+    {
+     "label": "(b)",
+     "text": "Polygons: triangles, quadrilaterals and general polygons;"
+    },
+    {
+     "label": "(c)",
+     "text": "Circles: angle properties, cyclic; quadrilaterals and intersecting chords;"
+    },
+    {
+     "label": "(d)",
+     "text": "construction."
+    }
+   ]
+  },
+  {
+   "number": "2",
+   "title": "Mensuration:",
+   "section": "III",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "calculate the perimeters and areas of triangles, quadrilaterals, circles and composite figures;"
+      },
+      {
+       "label": "ii.",
+       "text": "find the length of an arc, a chord, perimeters and areas of sectors and segments of circles;"
+      },
+      {
+       "label": "iii.",
+       "text": "calculate total surface areas and volumes of cuboids, cylinders. cones, pyramids, prisms, spheres and composite figures;"
+      },
+      {
+       "label": "iv.",
+       "text": "determine the distance between two points on the earth’s surface."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "lengths and areas of plane geometrical figures;"
+    },
+    {
+     "label": "(b)",
+     "text": "lengths of arcs and chords of a circle;"
+    },
+    {
+     "label": "(c)",
+     "text": "Perimeters and areas of sectors and segments of circles;"
+    },
+    {
+     "label": "(d)",
+     "text": "surface areas and volumes of simple solids and composite figures;"
+    },
+    {
+     "label": "(e)",
+     "text": "the earth as a sphere: longitudes and latitudes."
+    }
+   ]
+  },
+  {
+   "number": "3",
+   "title": "Loci:",
+   "section": "III",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "",
+       "text": "identify and interpret loci relating to parallel lines, perpendicular bisectors, angle bisectors and circles."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "",
+     "text": "locus in 2 dimensions based on geometric principles relating to lines and curves."
+    }
+   ]
+  },
+  {
+   "number": "4",
+   "title": "Coordinate Geometry:",
+   "section": "III",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "determine the midpoint and gradient of a line segment;"
+      },
+      {
+       "label": "ii.",
+       "text": "find the distance between two points;"
+      },
+      {
+       "label": "iii.",
+       "text": "identify conditions for parallelism and perpendicularity;"
+      },
+      {
+       "label": "iv.",
+       "text": "find the equation of a line in the two-point form, point-slope form, slope intercept form and the general form."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "midpoint and gradient of a line segment;"
+    },
+    {
+     "label": "(b)",
+     "text": "distance between two points;"
+    },
+    {
+     "label": "(c)",
+     "text": "parallel and perpendicular lines;"
+    },
+    {
+     "label": "(d)",
+     "text": "equations of straight lines."
+    }
+   ]
+  },
+  {
+   "number": "5",
+   "title": "Trigonometry:",
+   "section": "III",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "calculate the sine, cosine and tangent of angles between - 360º ≤ Ɵ ≤ 360º;"
+      },
+      {
+       "label": "ii.",
+       "text": "apply these special angles, e.g. 30º, 45º, 60º, 75º, 90º, 1050, 135º to solve simple problems in trigonometry;"
+      },
+      {
+       "label": "iii.",
+       "text": "solve problems involving angles of elevation and depression;"
+      },
+      {
+       "label": "iv.",
+       "text": "solve problems involving bearings;"
+      },
+      {
+       "label": "v.",
+       "text": "apply trigonometric formulae to find areas of triangles;"
+      },
+      {
+       "label": "vi.",
+       "text": "solve problems involving sine and cosine graphs."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "trigonometrical ratios of angles;"
+    },
+    {
+     "label": "(b)",
+     "text": "angles of elevation and depression;"
+    },
+    {
+     "label": "(c)",
+     "text": "bearings;"
+    },
+    {
+     "label": "(d)",
+     "text": "areas and solutions of triangle;"
+    },
+    {
+     "label": "(e)",
+     "text": "graphs of sine and cosine;"
+    },
+    {
+     "label": "(f)",
+     "text": "sine and cosine formulae."
+    }
+   ]
+  },
+  {
+   "number": "I",
+   "title": "Differentiation:",
+   "section": "IV",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "find the limit of a function;"
+      },
+      {
+       "label": "ii.",
+       "text": "differentiate explicit algebraic and simple trigonometrical functions."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "limit of a function;"
+    },
+    {
+     "label": "(b)",
+     "text": "differentiation of explicit algebraic and simple trigonometrical functions – sine, cosine and tangent."
+    }
+   ]
+  },
+  {
+   "number": "2",
+   "title": "Application of differentiation:",
+   "section": "IV",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "",
+       "text": "solve problems involving applications of rate of change, maxima and minima."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "rate of change;"
+    },
+    {
+     "label": "(b)",
+     "text": "maxima and minima."
+    }
+   ]
+  },
+  {
+   "number": "3",
+   "title": "Integration:",
+   "section": "IV",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "solve problems of integration involving algebraic and simple trigonometric functions;"
+      },
+      {
+       "label": "ii.",
+       "text": "calculate area under the curve (simple cases only)."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "integration of explicit algebraic and simple trigonometrical functions;"
+    },
+    {
+     "label": "(b)",
+     "text": "area under the curve."
+    }
+   ]
+  },
+  {
+   "number": "1",
+   "title": "Representation of data:",
+   "section": "V",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "identify and interpret frequency distribution tables;"
+      },
+      {
+       "label": "ii.",
+       "text": "interpret information on histogram, bar chat and pie chart."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "frequency distribution;"
+    },
+    {
+     "label": "(b)",
+     "text": "histogram, bar chart and pie chart."
+    }
+   ]
+  },
+  {
+   "number": "2",
+   "title": "Measures of Location:",
+   "section": "V",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "i.",
+       "text": "calculate the mean, mode and median of ungrouped and grouped data (simple cases only);"
+      },
+      {
+       "label": "ii.",
+       "text": "use Ogive to find the median, quartiles and percentiles."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "mean, mode and median of ungrouped and grouped data – (simple cases only);"
+    },
+    {
+     "label": "(b)",
+     "text": "cumulative frequency."
+    }
+   ]
+  },
+  {
+   "number": "3",
+   "title": "Measures of Dispersion:",
+   "section": "V",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "",
+       "text": "calculate the range, mean deviation, variance and standard deviation of ungrouped and grouped data."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "",
+     "text": "range, mean deviation, variance and standard deviation."
+    }
+   ]
+  },
+  {
+   "number": "4",
+   "title": "Permutation and Combination:",
+   "section": "V",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "",
+       "text": "solve simple problems involving permutation and combination."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "Linear and circular arrangements;"
+    },
+    {
+     "label": "(b)",
+     "text": "Arrangements involving repeated objects."
+    }
+   ]
+  },
+  {
+   "number": "5",
+   "title": "Probability:",
+   "section": "V",
+   "objectives": [
+    {
+     "intro": "Candidates should be able to:",
+     "items": [
+      {
+       "label": "",
+       "text": "solve simple problems in probability (including addition and multiplication)."
+      }
+     ]
+    }
+   ],
+   "contents": [
+    {
+     "label": "(a)",
+     "text": "experimental probability (tossing of coin, throwing of a dice etc);"
+    },
+    {
+     "label": "(b)",
+     "text": "Addition and multiplication of probabilities (mutual and independent cases)."
+    }
+   ]
+  }
+ ],
+ "examStructure": [
+  "MATHEMATICS",
+  "GENERAL OBJECTIVES",
+  "The aim of the Unified Tertiary Matriculation Examination (UTME) syllabus in Mathematics is to",
+  "prepare the candidates for the Board’s examination. It is designed to test the achievement of the",
+  "course objectives which are to:",
+  "(1) acquire computational and manipulative skills;",
+  "(2) develop precise, logical and formal reasoning skills;",
+  "(3) develop deductive skills in interpretation of graphs, diagrams and data;",
+  "(4) apply mathematical concepts to resolve issues in daily living.",
+  "This syllabus is divided into five sections:",
+  "I. Number and Numeration;",
+  "II. Algebra;",
+  "III. Geometry/Trigonometry;",
+  "IV. Calculus;",
+  "V. Statistics.",
+  "DETAILED SYLLABUS"
+ ],
+ "recommendedTexts": [
+  "RECOMMENDED TEXTS",
+  "Adelodun A. A. (2000)Distinction in Mathematics: Comprehensive Revision Text, (3rd Edition)",
+  "Ado –Ekiti: FNPL.",
+  "Anyebe, J. A. B. (1998) Basic Mathematics for Senior Secondary Schools and Remedial Students",
+  "in Higher Institutions, Lagos: Kenny Moore.",
+  "Channon, J. B. Smith, A. M. (2001)New General Mathematics for West Africa SSS 1 to 3, Lagos:",
+  "Longman.",
+  "David –Osuagwu, M. et al. (2000)New School Mathematics for Senior Secondary Schools, Onitsha:",
+  "Africana - FIRST Publishers.",
+  "Egbe. E et al (2000)Further Mathematics, Onitsha: Africana – FIRST Publishers",
+  "Ibude, S. O. et al.. (2003)Algebra and Calculus for Schools and Colleges: LINCEL Publishers.",
+  "Tuttuh – Adegun M. R. et al. (1997)Further Mathematics Project Books 1 to 3, Ibadan: NPS",
+  "Educational",
+  "Wisdomline Pass at Once JAMB."
+ ]
+}
